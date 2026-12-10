@@ -5,7 +5,8 @@
 **Visibility:** `PUBLIC`  
 **License:** `MIT License` (`Copyright (c) 2026 Aditya Vaibhav Bharti`)  
 **Default Branch:** `main`  
-**Readiness Status:** **READY FOR PUBLICATION** *(pending final `gh repo create --public --push` execution)*
+**Readiness Status:** **PUBLISHED SUCCESSFULLY**  
+**Confirmed Commit:** `fe41f84` on `main` (`https://github.com/bhartiaditya730-ux/MediAssist-AI-2.0`)
 
 ---
 
