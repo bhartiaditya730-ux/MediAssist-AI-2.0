@@ -1,0 +1,37 @@
+# Streamlit - Frontend UI framework
+streamlit
+
+# FastAPI - Backend web framework
+fastapi
+
+# Uvicorn - ASGI server for FastAPI
+uvicorn
+
+# Pydantic - Data validation (included with FastAPI)
+pydantic
+
+# MySQL Connector - Database connection
+mysql-connector-python
+
+# Bcrypt - Password hashing
+bcrypt
+
+# python-dotenv - Environment variable loading
+python-dotenv
+
+# Requests - HTTP client for frontend to call backend API
+requests
+
+# Data science and Machine Learning
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+joblib
+
+# RAG & AI Healthcare Chatbot
+faiss-cpu
+sentence-transformers
+google-genai

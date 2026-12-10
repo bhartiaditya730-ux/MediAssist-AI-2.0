@@ -1,0 +1,20 @@
+{
+  "model_id": "liver_disease",
+  "model_fingerprint": "a6d41b2b76d4e203",
+  "explanation_method": "both",
+  "requested_class": 1,
+  "feature_names": [
+    "age",
+    "gender",
+    "tot_bilirubin",
+    "direct_bilirubin",
+    "alkphos",
+    "sgpt",
+    "sgot",
+    "tot_proteins",
+    "albumin",
+    "ag_ratio"
+  ],
+  "execution_time_sec": 0.0607,
+  "status": "success"
+}

@@ -1,0 +1,10 @@
+=== Heart Disease (Combined Multi-Cohort): SVM (RBF) ===
+
+                    precision    recall  f1-score   support
+
+  No Heart Disease       0.82      0.71      0.76        82
+Heart Disease Risk       0.79      0.87      0.83       102
+
+          accuracy                           0.80       184
+         macro avg       0.80      0.79      0.79       184
+      weighted avg       0.80      0.80      0.80       184

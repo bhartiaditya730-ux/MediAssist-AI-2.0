@@ -1,0 +1,331 @@
+{
+  "task_key": "heart_disease",
+  "title": "Heart Disease (Combined Multi-Cohort)",
+  "dataset_name": "heart_disease_combined.csv",
+  "dataset_version": "2026-11-25",
+  "model_name": "SVM (RBF)",
+  "model_version": "2.0.0",
+  "training_timestamp": "2026-11-25T05:30:24.815929+00:00",
+  "random_state": 42,
+  "train_rows": 734,
+  "test_rows": 184,
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "feature_order": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "target_mapping": {
+    "0": "No Heart Disease",
+    "1": "Heart Disease Risk"
+  },
+  "preprocessing_config": "ColumnTransformer(SimpleImputer+StandardScaler) inside Pipeline",
+  "cv_scores": {
+    "Baseline (Dummy)": {
+      "cv_f1_mean": 0.7123,
+      "cv_f1_std": 0.0023,
+      "cv_f1_macro_mean": 0.3561,
+      "cv_balanced_acc_mean": 0.5,
+      "cv_roc_auc_mean": 0.5
+    },
+    "Logistic Regression": {
+      "cv_f1_mean": 0.8236,
+      "cv_f1_std": 0.0392,
+      "cv_f1_macro_mean": 0.7993,
+      "cv_balanced_acc_mean": 0.7992,
+      "cv_roc_auc_mean": 0.8731
+    },
+    "Decision Tree": {
+      "cv_f1_mean": 0.7874,
+      "cv_f1_std": 0.0319,
+      "cv_f1_macro_mean": 0.7467,
+      "cv_balanced_acc_mean": 0.7449,
+      "cv_roc_auc_mean": 0.7733
+    },
+    "Random Forest": {
+      "cv_f1_mean": 0.8314,
+      "cv_f1_std": 0.038,
+      "cv_f1_macro_mean": 0.8054,
+      "cv_balanced_acc_mean": 0.8054,
+      "cv_roc_auc_mean": 0.8691
+    },
+    "KNN (k=7)": {
+      "cv_f1_mean": 0.8301,
+      "cv_f1_std": 0.0321,
+      "cv_f1_macro_mean": 0.8006,
+      "cv_balanced_acc_mean": 0.799,
+      "cv_roc_auc_mean": 0.8585
+    },
+    "SVM (RBF)": {
+      "cv_f1_mean": 0.8373,
+      "cv_f1_std": 0.0423,
+      "cv_f1_macro_mean": 0.8068,
+      "cv_balanced_acc_mean": 0.8055,
+      "cv_roc_auc_mean": 0.8733
+    },
+    "Gradient Boosting": {
+      "cv_f1_mean": 0.8114,
+      "cv_f1_std": 0.0388,
+      "cv_f1_macro_mean": 0.7838,
+      "cv_balanced_acc_mean": 0.7834,
+      "cv_roc_auc_mean": 0.8591
+    }
+  },
+  "train_scores": {
+    "Baseline (Dummy)": {
+      "train_accuracy": 0.5531,
+      "train_f1": 0.7123
+    },
+    "Logistic Regression": {
+      "train_accuracy": 0.8147,
+      "train_f1": 0.8333
+    },
+    "Decision Tree": {
+      "train_accuracy": 0.8556,
+      "train_f1": 0.8729
+    },
+    "Random Forest": {
+      "train_accuracy": 0.9428,
+      "train_f1": 0.9493
+    },
+    "KNN (k=7)": {
+      "train_accuracy": 0.842,
+      "train_f1": 0.8606
+    },
+    "SVM (RBF)": {
+      "train_accuracy": 0.8692,
+      "train_f1": 0.8852
+    },
+    "Gradient Boosting": {
+      "train_accuracy": 0.9101,
+      "train_f1": 0.9203
+    }
+  },
+  "test_results": {
+    "Baseline (Dummy)": {
+      "accuracy": 0.5543,
+      "precision": 0.5543,
+      "recall_sensitivity": 1.0,
+      "specificity": 0.0,
+      "f1_score": 0.7133,
+      "roc_auc": 0.5,
+      "pr_auc": 0.5543,
+      "brier_score": 0.4457,
+      "confusion_matrix": [
+        [
+          0,
+          82
+        ],
+        [
+          0,
+          102
+        ]
+      ],
+      "tn": 0,
+      "fp": 82,
+      "fn": 0,
+      "tp": 102
+    },
+    "Logistic Regression": {
+      "accuracy": 0.8098,
+      "precision": 0.819,
+      "recall_sensitivity": 0.8431,
+      "specificity": 0.7683,
+      "f1_score": 0.8309,
+      "roc_auc": 0.8844,
+      "pr_auc": 0.9075,
+      "brier_score": 0.1372,
+      "confusion_matrix": [
+        [
+          63,
+          19
+        ],
+        [
+          16,
+          86
+        ]
+      ],
+      "tn": 63,
+      "fp": 19,
+      "fn": 16,
+      "tp": 86
+    },
+    "Decision Tree": {
+      "accuracy": 0.7663,
+      "precision": 0.7706,
+      "recall_sensitivity": 0.8235,
+      "specificity": 0.6951,
+      "f1_score": 0.7962,
+      "roc_auc": 0.7962,
+      "pr_auc": 0.7835,
+      "brier_score": 0.1806,
+      "confusion_matrix": [
+        [
+          57,
+          25
+        ],
+        [
+          18,
+          84
+        ]
+      ],
+      "tn": 57,
+      "fp": 25,
+      "fn": 18,
+      "tp": 84
+    },
+    "Random Forest": {
+      "accuracy": 0.8098,
+      "precision": 0.8131,
+      "recall_sensitivity": 0.8529,
+      "specificity": 0.7561,
+      "f1_score": 0.8325,
+      "roc_auc": 0.9091,
+      "pr_auc": 0.9237,
+      "brier_score": 0.1239,
+      "confusion_matrix": [
+        [
+          62,
+          20
+        ],
+        [
+          15,
+          87
+        ]
+      ],
+      "tn": 62,
+      "fp": 20,
+      "fn": 15,
+      "tp": 87
+    },
+    "KNN (k=7)": {
+      "accuracy": 0.8152,
+      "precision": 0.8269,
+      "recall_sensitivity": 0.8431,
+      "specificity": 0.7805,
+      "f1_score": 0.835,
+      "roc_auc": 0.8636,
+      "pr_auc": 0.8318,
+      "brier_score": 0.1392,
+      "confusion_matrix": [
+        [
+          64,
+          18
+        ],
+        [
+          16,
+          86
+        ]
+      ],
+      "tn": 64,
+      "fp": 18,
+      "fn": 16,
+      "tp": 86
+    },
+    "SVM (RBF)": {
+      "accuracy": 0.7989,
+      "precision": 0.7876,
+      "recall_sensitivity": 0.8725,
+      "specificity": 0.7073,
+      "f1_score": 0.8279,
+      "roc_auc": 0.8894,
+      "pr_auc": 0.8918,
+      "brier_score": 0.13,
+      "confusion_matrix": [
+        [
+          58,
+          24
+        ],
+        [
+          13,
+          89
+        ]
+      ],
+      "tn": 58,
+      "fp": 24,
+      "fn": 13,
+      "tp": 89
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.837,
+      "precision": 0.8273,
+      "recall_sensitivity": 0.8922,
+      "specificity": 0.7683,
+      "f1_score": 0.8585,
+      "roc_auc": 0.9127,
+      "pr_auc": 0.9194,
+      "brier_score": 0.1169,
+      "confusion_matrix": [
+        [
+          63,
+          19
+        ],
+        [
+          11,
+          91
+        ]
+      ],
+      "tn": 63,
+      "fp": 19,
+      "fn": 11,
+      "tp": 91
+    }
+  },
+  "best_test_metrics": {
+    "accuracy": 0.7989,
+    "precision": 0.7876,
+    "recall_sensitivity": 0.8725,
+    "specificity": 0.7073,
+    "f1_score": 0.8279,
+    "roc_auc": 0.8894,
+    "pr_auc": 0.8918,
+    "brier_score": 0.13,
+    "confusion_matrix": [
+      [
+        58,
+        24
+      ],
+      [
+        13,
+        89
+      ]
+    ],
+    "tn": 58,
+    "fp": 24,
+    "fn": 13,
+    "tp": 89
+  },
+  "dependency_versions": {
+    "python": "3.12.0",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  },
+  "notes": "918 unique patients across Cleveland/Hungarian/VA/Switzerland; chol=0 & trestbps=0 masked to NaN and median-imputed inside training folds. Cleveland comparison stored in models/heart_disease_cleveland/.",
+  "status": "active"
+}

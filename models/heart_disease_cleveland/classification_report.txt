@@ -1,0 +1,10 @@
+=== Heart Disease (Cleveland Cohort): SVM (RBF) ===
+
+                    precision    recall  f1-score   support
+
+  No Heart Disease       0.90      0.82      0.86        33
+Heart Disease Risk       0.81      0.89      0.85        28
+
+          accuracy                           0.85        61
+         macro avg       0.85      0.86      0.85        61
+      weighted avg       0.86      0.85      0.85        61

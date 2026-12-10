@@ -1,0 +1,18 @@
+{
+  "model_id": "diabetes_pima",
+  "model_fingerprint": "44c97537c5a8a450",
+  "explanation_method": "shap",
+  "requested_class": 1,
+  "feature_names": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "execution_time_sec": 0.0052,
+  "status": "success"
+}

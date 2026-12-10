@@ -1,0 +1,55 @@
+{
+  "task": "biomedical_ner_bio",
+  "base_model": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+  "dataset": "tner/bc5cdr",
+  "hardware": "cpu",
+  "split_sizes": {
+    "train": 600,
+    "val": 200,
+    "test": 300
+  },
+  "labels": [
+    "O",
+    "B-Chemical",
+    "B-Disease",
+    "I-Disease",
+    "I-Chemical"
+  ],
+  "test_metrics": {
+    "entity_precision": 0.7761,
+    "entity_recall": 0.7811,
+    "entity_f1": 0.7786,
+    "classification_report": {
+      "Chemical": {
+        "precision": 0.8883720930232558,
+        "recall": 0.7549407114624506,
+        "f1-score": 0.8162393162393162,
+        "support": 253
+      },
+      "Disease": {
+        "precision": 0.6811023622047244,
+        "recall": 0.812206572769953,
+        "f1-score": 0.740899357601713,
+        "support": 213
+      },
+      "micro avg": {
+        "precision": 0.7761194029850746,
+        "recall": 0.7811158798283262,
+        "f1-score": 0.7786096256684493,
+        "support": 466
+      },
+      "macro avg": {
+        "precision": 0.7847372276139901,
+        "recall": 0.7835736421162018,
+        "f1-score": 0.7785693369205147,
+        "support": 466
+      },
+      "weighted avg": {
+        "precision": 0.7936329242156438,
+        "recall": 0.7811158798283262,
+        "f1-score": 0.7818028115401542,
+        "support": 466
+      }
+    }
+  }
+}

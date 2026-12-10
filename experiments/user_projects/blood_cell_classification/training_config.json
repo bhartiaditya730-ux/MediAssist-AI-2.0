@@ -1,0 +1,30 @@
+{
+  "project_id": "blood_cell_classification",
+  "dataset_resolution": "64x64 RGB (resized from 63x64/64x64)",
+  "classes": [
+    "basophil",
+    "eosinophil",
+    "erythroblast",
+    "ig",
+    "lymphocyte",
+    "monocyte",
+    "neutrophil",
+    "platelet"
+  ],
+  "random_state": 42,
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "feature_count": 278,
+  "algorithms_compared": [
+    "logistic_regression",
+    "random_forest",
+    "extra_trees",
+    "mlp_classifier"
+  ],
+  "selection_metric": "val_macro_f1",
+  "selected_algorithm": "mlp_classifier",
+  "total_runtime_seconds": 573.8
+}

@@ -1,0 +1,47 @@
+{
+  "numeric_imputer": "median",
+  "numeric_scaler": "StandardScaler",
+  "categorical_imputer": "most_frequent",
+  "categorical_encoder": "OneHotEncoder(handle_unknown='ignore')",
+  "fitted_on": "train_split_only",
+  "val_size": 0.15,
+  "test_size": 0.15,
+  "random_state": 42,
+  "input_dim": 8,
+  "raw_feature_columns": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "numeric_columns": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "categorical_columns": [],
+  "transformed_feature_names": [
+    "num__Pregnancies",
+    "num__Glucose",
+    "num__BloodPressure",
+    "num__SkinThickness",
+    "num__Insulin",
+    "num__BMI",
+    "num__DiabetesPedigreeFunction",
+    "num__Age"
+  ],
+  "class_names": [
+    "0",
+    "1"
+  ],
+  "zero_masked_columns": []
+}

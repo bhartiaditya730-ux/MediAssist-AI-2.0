@@ -1,0 +1,15 @@
+{
+  "ingested_at": "2026-11-25 22:46:24",
+  "documents": 7,
+  "chunks": 27,
+  "embedding_dim": 384,
+  "doc_hashes": {
+    "who_diabetes_overview": "a07eb049cf2187fb0c0e603ad4d7ae6ec36255461e30e15798c39ebb612816aa",
+    "cdc_blood_pressure_hypertension": "3f01a7e096abe11849664ea64cc3576f392210e8e82a2392bf058e22fdefce84",
+    "who_cardiovascular_heart_health": "e76fd509d4c10bc68b3e2ec86d2f71ddb4012ddba65a18a1e74a6cb229570053",
+    "cdc_bmi_healthy_weight": "1eed751a05dc9fe5cca1513a3e62a1f445618ddb5fd6dee2d49a71b313994ff3",
+    "niddk_chronic_kidney_disease": "9373e056a6b7bb70da151f8272ecd8cb945519545cef41568a2f1ced81aec4c9",
+    "medlineplus_liver_health": "34e4605aa79aa1480fe56d3fbc8da6d16ae4d53233d6e2ec393220b0043075c2",
+    "nhlbi_heart_healthy_living": "3e0034226381e92f04d9573f1084257d7df9a1c9d5412b183b2c3f729046934e"
+  }
+}

@@ -1,0 +1,54 @@
+# Environment & local secrets (never commit)
+.env
+.env.local
+DEMO_CREDENTIALS.local.md
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local database backups & private dumps (keep clean schema DDL)
+*.sql
+*.sqlite
+!database/healthcare_database.sql
+backups/
+
+# Local raw/incoming/staging datasets & archives (respect third-party dataset licenses & size limits)
+data/incoming/
+data/staging/
+data/raw/
+data/processed/
+data/features/
+data/user_ml_projects/datasets/
+*.zip
+
+# Large ML/DL model binaries & checkpoints (>100 MB GitHub limit or binary artifacts)
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.safetensors
+*.bin
+experiments/user_projects/transformer_healthcare_nlp/base_model/
+experiments/user_projects/transformer_healthcare_nlp/checkpoints/
+experiments/user_projects/advanced_blood_cell_classification/checkpoints/
+
+# Local QA scratch screenshots (curated public screenshots live in screenshots/)
+qa_screenshots/
+documentation/browser_test_screenshots/

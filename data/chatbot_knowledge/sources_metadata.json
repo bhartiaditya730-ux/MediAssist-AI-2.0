@@ -1,0 +1,65 @@
+[
+  {
+    "doc_id": "who_diabetes_overview",
+    "filename": "docs/who_diabetes_overview.md",
+    "title": "WHO Fact Sheet: Diabetes Overview, Types, and Symptoms",
+    "organization": "World Health Organization (WHO)",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/diabetes",
+    "topic": "diabetes",
+    "retrieved_date": "2026-11-25"
+  },
+  {
+    "doc_id": "cdc_blood_pressure_hypertension",
+    "filename": "docs/cdc_blood_pressure_hypertension.md",
+    "title": "CDC: About High Blood Pressure & Healthy Precautions",
+    "organization": "Centers for Disease Control and Prevention (CDC)",
+    "source_url": "https://www.cdc.gov/high-blood-pressure/about/index.html",
+    "topic": "blood_pressure",
+    "retrieved_date": "2026-11-25"
+  },
+  {
+    "doc_id": "who_cardiovascular_heart_health",
+    "filename": "docs/who_cardiovascular_heart_health.md",
+    "title": "WHO Fact Sheet: Cardiovascular Diseases & Heart Health",
+    "organization": "World Health Organization (WHO)",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)",
+    "topic": "heart_disease",
+    "retrieved_date": "2026-11-25"
+  },
+  {
+    "doc_id": "cdc_bmi_healthy_weight",
+    "filename": "docs/cdc_bmi_healthy_weight.md",
+    "title": "CDC: Assessing Your Weight — About Body Mass Index (BMI)",
+    "organization": "Centers for Disease Control and Prevention (CDC)",
+    "source_url": "https://www.cdc.gov/bmi/about/index.html",
+    "topic": "bmi",
+    "retrieved_date": "2026-11-25"
+  },
+  {
+    "doc_id": "niddk_chronic_kidney_disease",
+    "filename": "docs/niddk_chronic_kidney_disease.md",
+    "title": "NIH NIDDK: Chronic Kidney Disease (CKD) Overview",
+    "organization": "National Institute of Diabetes and Digestive and Kidney Diseases (NIH)",
+    "source_url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd",
+    "topic": "kidney_disease",
+    "retrieved_date": "2026-11-25"
+  },
+  {
+    "doc_id": "medlineplus_liver_health",
+    "filename": "docs/medlineplus_liver_health.md",
+    "title": "MedlinePlus (NIH): Liver Diseases & Liver Function Tests",
+    "organization": "MedlinePlus / National Library of Medicine (NIH)",
+    "source_url": "https://medlineplus.gov/liverdiseases.html",
+    "topic": "liver_disease",
+    "retrieved_date": "2026-11-25"
+  },
+  {
+    "doc_id": "nhlbi_heart_healthy_living",
+    "filename": "docs/nhlbi_heart_healthy_living.md",
+    "title": "NIH NHLBI: Heart-Healthy Living & Cardiometabolic Wellness",
+    "organization": "National Heart, Lung, and Blood Institute (NIH)",
+    "source_url": "https://www.nhlbi.nih.gov/health/heart-healthy-living",
+    "topic": "cardiometabolic",
+    "retrieved_date": "2026-11-25"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "task": "biomedical_text_classification",
+  "base_model": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+  "dataset": "tner/bc5cdr (derived ground-truth sentence classes)",
+  "hardware": "cpu",
+  "split_sizes": {
+    "train": 600,
+    "val": 200,
+    "test": 300
+  },
+  "class_labels": [
+    "general_biomedical",
+    "disease_context",
+    "chemical_or_combined"
+  ],
+  "test_metrics": {
+    "accuracy": 0.83,
+    "precision_macro": 0.8134,
+    "recall_macro": 0.7872,
+    "macro_f1": 0.7966,
+    "weighted_f1": 0.8274,
+    "confusion_matrix": [
+      [
+        72,
+        12,
+        13
+      ],
+      [
+        2,
+        36,
+        15
+      ],
+      [
+        6,
+        3,
+        141
+      ]
+    ],
+    "per_class_report": {
+      "general_biomedical": {
+        "precision": 0.9,
+        "recall": 0.7422680412371134,
+        "f1-score": 0.8135593220338984,
+        "support": 97.0
+      },
+      "disease_context": {
+        "precision": 0.7058823529411765,
+        "recall": 0.6792452830188679,
+        "f1-score": 0.6923076923076923,
+        "support": 53.0
+      },
+      "chemical_or_combined": {
+        "precision": 0.834319526627219,
+        "recall": 0.94,
+        "f1-score": 0.8840125391849529,
+        "support": 150.0
+      },
+      "accuracy": 0.83,
+      "macro avg": {
+        "precision": 0.8134006265227985,
+        "recall": 0.7871711080853271,
+        "f1-score": 0.7966265178421811,
+        "support": 300.0
+      },
+      "weighted avg": {
+        "precision": 0.8328656456665506,
+        "recall": 0.83,
+        "f1-score": 0.8273648093577958,
+        "support": 300.0
+      }
+    }
+  }
+}

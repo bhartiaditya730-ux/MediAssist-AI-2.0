@@ -1,0 +1,136 @@
+{
+  "dataset": "lungcancer.csv",
+  "random_state": 42,
+  "features": [
+    "GENDER",
+    "AGE",
+    "SMOKING",
+    "YELLOW_FINGERS",
+    "ANXIETY",
+    "PEER_PRESSURE",
+    "CHRONIC_DISEASE",
+    "FATIGUE",
+    "ALLERGY",
+    "WHEEZING",
+    "ALCOHOL_CONSUMING",
+    "COUGHING",
+    "SHORTNESS_OF_BREATH",
+    "SWALLOWING_DIFFICULTY",
+    "CHEST_PAIN"
+  ],
+  "best_model": "Naive Bayes",
+  "cv_training_scores": {
+    "Baseline (Most Frequent)": {
+      "mean_f1": 0.671835452144037,
+      "std_f1": 0.000445461731182199
+    },
+    "Logistic Regression": {
+      "mean_f1": 0.5308939535059348,
+      "std_f1": 0.02171126653764088
+    },
+    "Decision Tree": {
+      "mean_f1": 0.5132930273827219,
+      "std_f1": 0.025922011609255374
+    },
+    "Random Forest": {
+      "mean_f1": 0.5226588095567752,
+      "std_f1": 0.02433425589013402
+    },
+    "Naive Bayes": {
+      "mean_f1": 0.5321869959877171,
+      "std_f1": 0.022456768609985488
+    }
+  },
+  "test_evaluation": {
+    "Baseline (Most Frequent)": {
+      "accuracy": 0.5066666666666667,
+      "precision": 0.5066666666666667,
+      "recall": 1.0,
+      "f1_score": 0.672566371681416,
+      "roc_auc": 0.5,
+      "pr_auc": 0.5066666666666667,
+      "confusion_matrix": [
+        [
+          0,
+          296
+        ],
+        [
+          0,
+          304
+        ]
+      ]
+    },
+    "Logistic Regression": {
+      "accuracy": 0.52,
+      "precision": 0.5235294117647059,
+      "recall": 0.5855263157894737,
+      "f1_score": 0.5527950310559007,
+      "roc_auc": 0.5098128556187767,
+      "pr_auc": 0.5280276622892623,
+      "confusion_matrix": [
+        [
+          134,
+          162
+        ],
+        [
+          126,
+          178
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "accuracy": 0.5083333333333333,
+      "precision": 0.5144694533762058,
+      "recall": 0.5263157894736842,
+      "f1_score": 0.5203252032520326,
+      "roc_auc": 0.4987942300853485,
+      "pr_auc": 0.49554910236157557,
+      "confusion_matrix": [
+        [
+          145,
+          151
+        ],
+        [
+          144,
+          160
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.52,
+      "precision": 0.5251572327044025,
+      "recall": 0.5493421052631579,
+      "f1_score": 0.5369774919614148,
+      "roc_auc": 0.5338726884779517,
+      "pr_auc": 0.5408133148461564,
+      "confusion_matrix": [
+        [
+          145,
+          151
+        ],
+        [
+          137,
+          167
+        ]
+      ]
+    },
+    "Naive Bayes": {
+      "accuracy": 0.5133333333333333,
+      "precision": 0.5177514792899408,
+      "recall": 0.5756578947368421,
+      "f1_score": 0.5451713395638629,
+      "roc_auc": 0.5132801386913229,
+      "pr_auc": 0.5294382080744142,
+      "confusion_matrix": [
+        [
+          133,
+          163
+        ],
+        [
+          129,
+          175
+        ]
+      ]
+    }
+  }
+}

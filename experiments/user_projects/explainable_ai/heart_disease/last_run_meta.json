@@ -1,0 +1,23 @@
+{
+  "model_id": "heart_disease",
+  "model_fingerprint": "bb6fa4c68a320126",
+  "explanation_method": "both",
+  "requested_class": 1,
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "execution_time_sec": 0.201,
+  "status": "success"
+}

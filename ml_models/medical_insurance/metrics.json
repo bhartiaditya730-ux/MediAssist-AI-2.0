@@ -1,0 +1,56 @@
+{
+  "dataset": "medical_insurance.csv",
+  "type": "Regression",
+  "random_state": 42,
+  "numeric_features": [
+    "age",
+    "bmi",
+    "children"
+  ],
+  "categorical_features": [
+    "sex",
+    "smoker",
+    "region"
+  ],
+  "best_model": "Random Forest Regressor",
+  "cv_training_scores": {
+    "Baseline (Mean Predictor)": {
+      "mean_r2": -0.00252120315226545,
+      "std_r2": 0.001480805714193437
+    },
+    "Linear Regression": {
+      "mean_r2": 0.722784456117183,
+      "std_r2": 0.02825962357184464
+    },
+    "Ridge Regression": {
+      "mean_r2": 0.7228085476876117,
+      "std_r2": 0.02778775521116104
+    },
+    "Random Forest Regressor": {
+      "mean_r2": 0.8364807718597198,
+      "std_r2": 0.030391789816360926
+    }
+  },
+  "test_evaluation": {
+    "Baseline (Mean Predictor)": {
+      "mae": 9861.797880026175,
+      "rmse": 13612.426003009037,
+      "r2_score": -0.008391982350864469
+    },
+    "Linear Regression": {
+      "mae": 4177.045561036324,
+      "rmse": 5956.342894363587,
+      "r2_score": 0.8069287081198012
+    },
+    "Ridge Regression": {
+      "mae": 4193.891909470012,
+      "rmse": 5971.861740959922,
+      "r2_score": 0.8059213292402456
+    },
+    "Random Forest Regressor": {
+      "mae": 2447.393944142163,
+      "rmse": 4327.265632575681,
+      "r2_score": 0.8980973610172535
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "numeric_imputer": "median",
+  "numeric_scaler": "StandardScaler",
+  "categorical_imputer": "most_frequent",
+  "categorical_encoder": "OneHotEncoder(handle_unknown='ignore')",
+  "fitted_on": "train_split_only",
+  "val_size": 0.15,
+  "test_size": 0.15,
+  "random_state": 42,
+  "input_dim": 13,
+  "raw_feature_columns": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "numeric_columns": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "categorical_columns": [],
+  "transformed_feature_names": [
+    "num__age",
+    "num__sex",
+    "num__cp",
+    "num__trestbps",
+    "num__chol",
+    "num__fbs",
+    "num__restecg",
+    "num__thalach",
+    "num__exang",
+    "num__oldpeak",
+    "num__slope",
+    "num__ca",
+    "num__thal"
+  ],
+  "class_names": [
+    "0",
+    "1"
+  ],
+  "zero_masked_columns": []
+}

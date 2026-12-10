@@ -1,0 +1,290 @@
+{
+  "task_key": "liver_disease",
+  "title": "Liver Disease (ILPD)",
+  "dataset_name": "Indian Liver Patient Dataset (ILPD).csv",
+  "dataset_version": "2026-11-25",
+  "model_name": "Random Forest (Balanced)",
+  "model_version": "2.0.0",
+  "training_timestamp": "2026-11-25T05:30:51.893618+00:00",
+  "random_state": 42,
+  "train_rows": 456,
+  "test_rows": 114,
+  "feature_names": [
+    "age",
+    "gender",
+    "tot_bilirubin",
+    "direct_bilirubin",
+    "alkphos",
+    "sgpt",
+    "sgot",
+    "tot_proteins",
+    "albumin",
+    "ag_ratio"
+  ],
+  "feature_order": [
+    "age",
+    "gender",
+    "tot_bilirubin",
+    "direct_bilirubin",
+    "alkphos",
+    "sgpt",
+    "sgot",
+    "tot_proteins",
+    "albumin",
+    "ag_ratio"
+  ],
+  "target_mapping": {
+    "0": "Non-Liver Patient",
+    "1": "Liver Disease Risk"
+  },
+  "preprocessing_config": "ColumnTransformer(SimpleImputer+StandardScaler) inside Pipeline",
+  "cv_scores": {
+    "Baseline (Dummy)": {
+      "cv_f1_mean": 0.8323,
+      "cv_f1_std": 0.0021,
+      "cv_f1_macro_mean": 0.4161,
+      "cv_balanced_acc_mean": 0.5,
+      "cv_roc_auc_mean": 0.5
+    },
+    "Logistic Regression (Balanced)": {
+      "cv_f1_mean": 0.6849,
+      "cv_f1_std": 0.0538,
+      "cv_f1_macro_mean": 0.6153,
+      "cv_balanced_acc_mean": 0.6719,
+      "cv_roc_auc_mean": 0.7182
+    },
+    "Decision Tree (Balanced)": {
+      "cv_f1_mean": 0.6345,
+      "cv_f1_std": 0.0624,
+      "cv_f1_macro_mean": 0.5616,
+      "cv_balanced_acc_mean": 0.6165,
+      "cv_roc_auc_mean": 0.6361
+    },
+    "Random Forest (Balanced)": {
+      "cv_f1_mean": 0.739,
+      "cv_f1_std": 0.0449,
+      "cv_f1_macro_mean": 0.6287,
+      "cv_balanced_acc_mean": 0.654,
+      "cv_roc_auc_mean": 0.7139
+    },
+    "SVM (Balanced)": {
+      "cv_f1_mean": 0.8318,
+      "cv_f1_std": 0.005,
+      "cv_f1_macro_mean": 0.4657,
+      "cv_balanced_acc_mean": 0.5215,
+      "cv_roc_auc_mean": 0.7048
+    },
+    "Gradient Boosting": {
+      "cv_f1_mean": 0.8017,
+      "cv_f1_std": 0.008,
+      "cv_f1_macro_mean": 0.5691,
+      "cv_balanced_acc_mean": 0.5702,
+      "cv_roc_auc_mean": 0.6873
+    }
+  },
+  "train_scores": {
+    "Baseline (Dummy)": {
+      "train_accuracy": 0.7127,
+      "train_f1": 0.8323
+    },
+    "Logistic Regression (Balanced)": {
+      "train_accuracy": 0.6469,
+      "train_f1": 0.6945
+    },
+    "Decision Tree (Balanced)": {
+      "train_accuracy": 0.7127,
+      "train_f1": 0.757
+    },
+    "Random Forest (Balanced)": {
+      "train_accuracy": 0.8487,
+      "train_f1": 0.8812
+    },
+    "SVM (Balanced)": {
+      "train_accuracy": 0.7259,
+      "train_f1": 0.8379
+    },
+    "Gradient Boosting": {
+      "train_accuracy": 0.8838,
+      "train_f1": 0.9233
+    }
+  },
+  "test_results": {
+    "Baseline (Dummy)": {
+      "accuracy": 0.7105,
+      "precision": 0.7105,
+      "recall_sensitivity": 1.0,
+      "specificity": 0.0,
+      "f1_score": 0.8308,
+      "roc_auc": 0.5,
+      "pr_auc": 0.7105,
+      "brier_score": 0.2895,
+      "confusion_matrix": [
+        [
+          0,
+          33
+        ],
+        [
+          0,
+          81
+        ]
+      ],
+      "tn": 0,
+      "fp": 33,
+      "fn": 0,
+      "tp": 81
+    },
+    "Logistic Regression (Balanced)": {
+      "accuracy": 0.7281,
+      "precision": 0.9167,
+      "recall_sensitivity": 0.679,
+      "specificity": 0.8485,
+      "f1_score": 0.7801,
+      "roc_auc": 0.8006,
+      "pr_auc": 0.9259,
+      "brier_score": 0.1765,
+      "confusion_matrix": [
+        [
+          28,
+          5
+        ],
+        [
+          26,
+          55
+        ]
+      ],
+      "tn": 28,
+      "fp": 5,
+      "fn": 26,
+      "tp": 55
+    },
+    "Decision Tree (Balanced)": {
+      "accuracy": 0.7456,
+      "precision": 0.8824,
+      "recall_sensitivity": 0.7407,
+      "specificity": 0.7576,
+      "f1_score": 0.8054,
+      "roc_auc": 0.7735,
+      "pr_auc": 0.8869,
+      "brier_score": 0.1808,
+      "confusion_matrix": [
+        [
+          25,
+          8
+        ],
+        [
+          21,
+          60
+        ]
+      ],
+      "tn": 25,
+      "fp": 8,
+      "fn": 21,
+      "tp": 60
+    },
+    "Random Forest (Balanced)": {
+      "accuracy": 0.7018,
+      "precision": 0.8615,
+      "recall_sensitivity": 0.6914,
+      "specificity": 0.7273,
+      "f1_score": 0.7671,
+      "roc_auc": 0.789,
+      "pr_auc": 0.9152,
+      "brier_score": 0.1681,
+      "confusion_matrix": [
+        [
+          24,
+          9
+        ],
+        [
+          25,
+          56
+        ]
+      ],
+      "tn": 24,
+      "fp": 9,
+      "fn": 25,
+      "tp": 56
+    },
+    "SVM (Balanced)": {
+      "accuracy": 0.7193,
+      "precision": 0.7168,
+      "recall_sensitivity": 1.0,
+      "specificity": 0.0303,
+      "f1_score": 0.8351,
+      "roc_auc": 0.8028,
+      "pr_auc": 0.9208,
+      "brier_score": 0.1631,
+      "confusion_matrix": [
+        [
+          1,
+          32
+        ],
+        [
+          0,
+          81
+        ]
+      ],
+      "tn": 1,
+      "fp": 32,
+      "fn": 0,
+      "tp": 81
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.7018,
+      "precision": 0.7238,
+      "recall_sensitivity": 0.9383,
+      "specificity": 0.1212,
+      "f1_score": 0.8172,
+      "roc_auc": 0.7486,
+      "pr_auc": 0.905,
+      "brier_score": 0.1813,
+      "confusion_matrix": [
+        [
+          4,
+          29
+        ],
+        [
+          5,
+          76
+        ]
+      ],
+      "tn": 4,
+      "fp": 29,
+      "fn": 5,
+      "tp": 76
+    }
+  },
+  "best_test_metrics": {
+    "accuracy": 0.7018,
+    "precision": 0.8615,
+    "recall_sensitivity": 0.6914,
+    "specificity": 0.7273,
+    "f1_score": 0.7671,
+    "roc_auc": 0.789,
+    "pr_auc": 0.9152,
+    "brier_score": 0.1681,
+    "confusion_matrix": [
+      [
+        24,
+        9
+      ],
+      [
+        25,
+        56
+      ]
+    ],
+    "tn": 24,
+    "fp": 9,
+    "fn": 25,
+    "tp": 56
+  },
+  "dependency_versions": {
+    "python": "3.12.0",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  },
+  "notes": "Corrected header-shift in CSV columns 5-10 (alkphos/sgpt/sgot/tot_proteins/albumin/ag_ratio); removed 13 duplicates; balanced class weights applied for minority class.",
+  "status": "active"
+}

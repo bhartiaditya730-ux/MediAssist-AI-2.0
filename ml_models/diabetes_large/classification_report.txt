@@ -1,0 +1,10 @@
+=== CLASSIFICATION REPORT: HistGradientBoosting (Balanced) (Large Diabetes Dataset) ===
+
+              precision    recall  f1-score   support
+
+Non-Diabetic       0.99      0.90      0.94     17534
+    Diabetic       0.48      0.91      0.63      1696
+
+    accuracy                           0.90     19230
+   macro avg       0.73      0.91      0.79     19230
+weighted avg       0.95      0.90      0.92     19230

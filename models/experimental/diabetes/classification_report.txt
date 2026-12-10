@@ -1,0 +1,20 @@
+=== Logistic Regression ===
+                 precision    recall  f1-score   support
+
+No Diabetes (0)     0.7523    0.8200    0.7847       100
+   Diabetes (1)     0.6000    0.5000    0.5455        54
+
+       accuracy                         0.7078       154
+      macro avg     0.6761    0.6600    0.6651       154
+   weighted avg     0.6989    0.7078    0.7008       154
+
+=== Random Forest ===
+                 precision    recall  f1-score   support
+
+No Diabetes (0)     0.8353    0.7100    0.7676       100
+   Diabetes (1)     0.5797    0.7407    0.6504        54
+
+       accuracy                         0.7208       154
+      macro avg     0.7075    0.7254    0.7090       154
+   weighted avg     0.7457    0.7208    0.7265       154
+

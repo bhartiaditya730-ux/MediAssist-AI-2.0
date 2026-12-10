@@ -1,0 +1,128 @@
+{
+  "experiment_id": "dnn_heart_disease_47979217dd",
+  "candidate_status": "candidate_isolated",
+  "promoted_to_production": false,
+  "split_sizes": {
+    "train": 642,
+    "val": 138,
+    "test": 138
+  },
+  "ann_metrics": {
+    "model_name": "PyTorch ANN",
+    "accuracy": 0.8043,
+    "precision": 0.8025,
+    "recall": 0.8553,
+    "f1_score": 0.828,
+    "roc_auc": 0.8983,
+    "confusion_matrix": [
+      [
+        46,
+        16
+      ],
+      [
+        11,
+        65
+      ]
+    ],
+    "train_accuracy": 0.8458,
+    "val_accuracy": 0.8333,
+    "generalization_gap": 0.0415,
+    "training_time_sec": 0.8541,
+    "inference_time_ms": 0.2432
+  },
+  "baseline_comparison": [
+    {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.7899,
+      "precision": 0.7831,
+      "recall": 0.8553,
+      "f1_score": 0.8176,
+      "roc_auc": 0.8708,
+      "confusion_matrix": [
+        [
+          44,
+          18
+        ],
+        [
+          11,
+          65
+        ]
+      ],
+      "train_accuracy": 0.8146,
+      "val_accuracy": 0.8188,
+      "generalization_gap": 0.0247,
+      "training_time_sec": 0.0028,
+      "inference_time_ms": 0.2273
+    },
+    {
+      "model_name": "Random Forest",
+      "accuracy": 0.7826,
+      "precision": 0.7805,
+      "recall": 0.8421,
+      "f1_score": 0.8101,
+      "roc_auc": 0.8916,
+      "confusion_matrix": [
+        [
+          44,
+          18
+        ],
+        [
+          12,
+          64
+        ]
+      ],
+      "train_accuracy": 1.0,
+      "val_accuracy": 0.8043,
+      "generalization_gap": 0.2174,
+      "training_time_sec": 0.1871,
+      "inference_time_ms": 18.8122
+    },
+    {
+      "model_name": "Gradient Boosting",
+      "accuracy": 0.8043,
+      "precision": 0.8025,
+      "recall": 0.8553,
+      "f1_score": 0.828,
+      "roc_auc": 0.8903,
+      "confusion_matrix": [
+        [
+          46,
+          16
+        ],
+        [
+          11,
+          65
+        ]
+      ],
+      "train_accuracy": 0.9221,
+      "val_accuracy": 0.8043,
+      "generalization_gap": 0.1178,
+      "training_time_sec": 0.0879,
+      "inference_time_ms": 0.5663
+    },
+    {
+      "model_name": "PyTorch ANN",
+      "accuracy": 0.8043,
+      "precision": 0.8025,
+      "recall": 0.8553,
+      "f1_score": 0.828,
+      "roc_auc": 0.8983,
+      "confusion_matrix": [
+        [
+          46,
+          16
+        ],
+        [
+          11,
+          65
+        ]
+      ],
+      "train_accuracy": 0.8458,
+      "val_accuracy": 0.8333,
+      "generalization_gap": 0.0415,
+      "training_time_sec": 0.8541,
+      "inference_time_ms": 0.2432
+    }
+  ],
+  "disclaimer": "Educational research output only. This candidate neural network is not clinically validated and must not be used for medical diagnosis or treatment."
+}

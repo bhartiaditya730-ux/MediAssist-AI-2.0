@@ -1,0 +1,101 @@
+{
+  "task": "Task 29 Experimental Kidney",
+  "dataset": "data/raw/new_model.csv",
+  "dataset_rows": 400,
+  "train_rows": 320,
+  "test_rows": 80,
+  "class_distribution": {
+    "1": 250,
+    "0": 150
+  },
+  "features": [
+    "Bp",
+    "Sg",
+    "Al",
+    "Su",
+    "Rbc",
+    "Bu",
+    "Sc",
+    "Sod",
+    "Pot",
+    "Hemo",
+    "Wbcc",
+    "Rbcc",
+    "Htn"
+  ],
+  "numeric_features": [
+    "Bp",
+    "Sg",
+    "Bu",
+    "Sc",
+    "Sod",
+    "Pot",
+    "Hemo",
+    "Wbcc",
+    "Rbcc"
+  ],
+  "categorical_ordinal_features": [
+    "Al",
+    "Su",
+    "Rbc",
+    "Htn"
+  ],
+  "target": "Class",
+  "class_mapping": {
+    "0": "Low CKD Risk",
+    "1": "CKD Risk"
+  },
+  "random_state": 42,
+  "trained_at_utc": "2026-12-08T18:52:43.479982+00:00",
+  "selected_model": "RandomForest",
+  "models": {
+    "LogisticRegression": {
+      "model_name": "LogisticRegression",
+      "cv_accuracy_mean": 0.9719,
+      "cv_f1_macro_mean": 0.9704,
+      "cv_roc_auc_mean": 0.9983,
+      "train_accuracy": 0.9875,
+      "train_f1_macro": 0.9868,
+      "test_accuracy": 0.975,
+      "test_precision_macro": 0.9688,
+      "test_recall_macro": 0.98,
+      "test_f1_macro": 0.9737,
+      "test_roc_auc": 0.998,
+      "overfit_acc_gap": 0.0125,
+      "confusion_matrix": [
+        [
+          30,
+          0
+        ],
+        [
+          2,
+          48
+        ]
+      ]
+    },
+    "RandomForest": {
+      "model_name": "RandomForest",
+      "cv_accuracy_mean": 0.9875,
+      "cv_f1_macro_mean": 0.9866,
+      "cv_roc_auc_mean": 0.999,
+      "train_accuracy": 1.0,
+      "train_f1_macro": 1.0,
+      "test_accuracy": 1.0,
+      "test_precision_macro": 1.0,
+      "test_recall_macro": 1.0,
+      "test_f1_macro": 1.0,
+      "test_roc_auc": 1.0,
+      "overfit_acc_gap": 0.0,
+      "confusion_matrix": [
+        [
+          30,
+          0
+        ],
+        [
+          0,
+          50
+        ]
+      ]
+    }
+  }
+}

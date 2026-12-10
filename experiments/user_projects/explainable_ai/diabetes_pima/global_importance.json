@@ -1,0 +1,43 @@
+{
+  "model_id": "diabetes_pima",
+  "model_fingerprint": "44c97537c5a8a450",
+  "explainer_name": "LinearExplainer",
+  "sample_count": 75,
+  "explained_class_index": 1,
+  "explained_class_label": "Elevated Risk (1)",
+  "global_importance": [
+    {
+      "feature": "Glucose",
+      "mean_abs_shap": 1.051306
+    },
+    {
+      "feature": "BMI",
+      "mean_abs_shap": 0.541191
+    },
+    {
+      "feature": "Pregnancies",
+      "mean_abs_shap": 0.320568
+    },
+    {
+      "feature": "DiabetesPedigreeFunction",
+      "mean_abs_shap": 0.175016
+    },
+    {
+      "feature": "Age",
+      "mean_abs_shap": 0.15105
+    },
+    {
+      "feature": "Insulin",
+      "mean_abs_shap": 0.043108
+    },
+    {
+      "feature": "BloodPressure",
+      "mean_abs_shap": 0.028207
+    },
+    {
+      "feature": "SkinThickness",
+      "mean_abs_shap": 0.021477
+    }
+  ],
+  "execution_time_sec": 0.0101
+}

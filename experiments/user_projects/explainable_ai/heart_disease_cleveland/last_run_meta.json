@@ -1,0 +1,23 @@
+{
+  "model_id": "heart_disease_cleveland",
+  "model_fingerprint": "34bd791bba33941c",
+  "explanation_method": "both",
+  "requested_class": 1,
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "execution_time_sec": 0.0974,
+  "status": "success"
+}

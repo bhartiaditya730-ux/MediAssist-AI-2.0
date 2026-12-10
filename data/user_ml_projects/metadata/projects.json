@@ -1,0 +1,444 @@
+{
+  "blood_cell_classification": {
+    "project_id": "blood_cell_classification",
+    "project_name": "Blood Cell Image Classification",
+    "notebook_filename": "blood-cell-cancer-detection(1).ipynb",
+    "dataset_name": "Blood Cell Microscopy Images (6 Classes)",
+    "problem_type": "Multiclass Image Classification (6 classes)",
+    "feature_columns": [
+      "64x64_RGB_HSV_spatial_gradient_278d"
+    ],
+    "target_column": "cell_class (8 classes)",
+    "algorithms": [
+      "logistic_regression",
+      "random_forest",
+      "extra_trees",
+      "mlp_classifier"
+    ],
+    "model_architecture": "64x64 RGB Feature Extractor + mlp_classifier (8-class Scikit-learn Pipeline)",
+    "row_count_or_image_count": 17092,
+    "expected_columns": [],
+    "dataset_path": "D:\\python_ml_project\\data\\user_ml_projects\\datasets\\blood_cell_images",
+    "model_artifact_path": "D:\\python_ml_project\\data\\user_ml_projects\\experiments\\blood_cell_classification\\candidate_model.joblib",
+    "evaluation_status": "evaluated_candidate_isolated",
+    "notebook_caveat": "Notebook reports ~99.58% on 870 Kaggle test images (8,694 train / 1,304 val) saved as Bloods.h5. Neither the raw image directory nor Bloods.h5 is included locally. Named Blood Cell Image Classification (does not diagnose cancer/leukemia).",
+    "missing_requirements": null,
+    "reproducible_pipeline_available": true,
+    "evaluation_verified": true,
+    "latest_results": {
+      "selected_algorithm": "mlp_classifier",
+      "train_rows": 11952,
+      "val_rows": 2561,
+      "test_rows": 2562,
+      "validation_comparison": [
+        {
+          "algorithm": "logistic_regression",
+          "train_accuracy": 0.9473,
+          "val_accuracy": 0.9078,
+          "val_macro_precision": 0.8976,
+          "val_macro_recall": 0.9013,
+          "val_macro_f1": 0.8991,
+          "fit_seconds": 70.05
+        },
+        {
+          "algorithm": "random_forest",
+          "train_accuracy": 1.0,
+          "val_accuracy": 0.895,
+          "val_macro_precision": 0.8913,
+          "val_macro_recall": 0.8769,
+          "val_macro_f1": 0.8832,
+          "fit_seconds": 16.82
+        },
+        {
+          "algorithm": "extra_trees",
+          "train_accuracy": 1.0,
+          "val_accuracy": 0.893,
+          "val_macro_precision": 0.8904,
+          "val_macro_recall": 0.8727,
+          "val_macro_f1": 0.8805,
+          "fit_seconds": 6.61
+        },
+        {
+          "algorithm": "mlp_classifier",
+          "train_accuracy": 0.9917,
+          "val_accuracy": 0.9153,
+          "val_macro_precision": 0.9077,
+          "val_macro_recall": 0.9073,
+          "val_macro_f1": 0.9074,
+          "fit_seconds": 26.17,
+          "loss_curve": [
+            0.8071,
+            0.3281,
+            0.2354,
+            0.1787,
+            0.1396,
+            0.1103,
+            0.084,
+            0.0662,
+            0.0507,
+            0.0352,
+            0.027,
+            0.0187,
+            0.0187,
+            0.0142,
+            0.0141,
+            0.0155,
+            0.0109,
+            0.0072,
+            0.0066,
+            0.0034,
+            0.0026,
+            0.0023
+          ],
+          "validation_scores": [
+            0.8654,
+            0.8871,
+            0.9064,
+            0.908,
+            0.9139,
+            0.9055,
+            0.9114,
+            0.913,
+            0.9139,
+            0.9181,
+            0.9247,
+            0.9239,
+            0.9189,
+            0.9206,
+            0.9214,
+            0.9214,
+            0.9206,
+            0.9247,
+            0.9181,
+            0.9222,
+            0.9231,
+            0.9222
+          ]
+        }
+      ],
+      "test_metrics": {
+        "accuracy": 0.9075,
+        "macro_precision": 0.8984,
+        "macro_recall": 0.8985,
+        "macro_f1": 0.8983
+      },
+      "per_class_report": {
+        "basophil": {
+          "precision": 0.8370786516853933,
+          "recall": 0.8186813186813187,
+          "f1-score": 0.8277777777777777,
+          "support": 182.0
+        },
+        "eosinophil": {
+          "precision": 0.9762419006479481,
+          "recall": 0.9678800856531049,
+          "f1-score": 0.9720430107526882,
+          "support": 467.0
+        },
+        "erythroblast": {
+          "precision": 0.9432314410480349,
+          "recall": 0.9310344827586207,
+          "f1-score": 0.9370932754880694,
+          "support": 232.0
+        },
+        "ig": {
+          "precision": 0.819047619047619,
+          "recall": 0.7926267281105991,
+          "f1-score": 0.8056206088992974,
+          "support": 434.0
+        },
+        "lymphocyte": {
+          "precision": 0.9130434782608695,
+          "recall": 0.9230769230769231,
+          "f1-score": 0.9180327868852459,
+          "support": 182.0
+        },
+        "monocyte": {
+          "precision": 0.7873303167420814,
+          "recall": 0.8169014084507042,
+          "f1-score": 0.8018433179723502,
+          "support": 213.0
+        },
+        "neutrophil": {
+          "precision": 0.9166666666666666,
+          "recall": 0.946,
+          "f1-score": 0.9311023622047244,
+          "support": 500.0
+        },
+        "platelet": {
+          "precision": 0.9943019943019943,
+          "recall": 0.9914772727272727,
+          "f1-score": 0.9928876244665719,
+          "support": 352.0
+        },
+        "accuracy": 0.9074941451990632,
+        "macro avg": {
+          "precision": 0.8983677585500759,
+          "recall": 0.898459777432318,
+          "f1-score": 0.8983000955558407,
+          "support": 2562.0
+        },
+        "weighted avg": {
+          "precision": 0.9073975601234664,
+          "recall": 0.9074941451990632,
+          "f1-score": 0.9073250759595665,
+          "support": 2562.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          149,
+          0,
+          0,
+          20,
+          5,
+          8,
+          0,
+          0
+        ],
+        [
+          1,
+          452,
+          0,
+          4,
+          1,
+          3,
+          6,
+          0
+        ],
+        [
+          1,
+          0,
+          216,
+          5,
+          1,
+          3,
+          5,
+          1
+        ],
+        [
+          16,
+          5,
+          5,
+          344,
+          6,
+          30,
+          28,
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          4,
+          168,
+          3,
+          3,
+          0
+        ],
+        [
+          6,
+          1,
+          0,
+          30,
+          1,
+          174,
+          1,
+          0
+        ],
+        [
+          2,
+          5,
+          4,
+          13,
+          2,
+          0,
+          473,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          349
+        ]
+      ],
+      "classes": [
+        "basophil",
+        "eosinophil",
+        "erythroblast",
+        "ig",
+        "lymphocyte",
+        "monocyte",
+        "neutrophil",
+        "platelet"
+      ]
+    },
+    "created_at": "2026-11-26 23:06:34",
+    "updated_at": "2026-12-06 23:19:48",
+    "notebook_available": true,
+    "raw_dataset_available": true,
+    "trained_model_available": true,
+    "status": "evaluated_candidate_ready"
+  },
+  "obesity_classification": {
+    "project_id": "obesity_classification",
+    "project_name": "Obesity Level Classification",
+    "notebook_filename": "obesity-level-classification-with-99-accuracy(1).ipynb",
+    "dataset_name": "ObesityDataSet_raw_and_data_sinthetic.csv",
+    "problem_type": "Multiclass Tabular Classification (7 obesity levels)",
+    "feature_columns": [
+      "Gender",
+      "Age",
+      "Height",
+      "Weight",
+      "family_history_with_overweight",
+      "FAVC",
+      "FCVC",
+      "NCP",
+      "CAEC",
+      "SMOKE",
+      "CH2O",
+      "SCC",
+      "FAF",
+      "TUE",
+      "CALC",
+      "MTRANS"
+    ],
+    "target_column": "NObeyesdad",
+    "algorithms": [
+      "logistic_regression",
+      "knn",
+      "decision_tree",
+      "random_forest",
+      "svm_rbf"
+    ],
+    "model_architecture": "Scikit-learn ColumnTransformer Pipeline (Median/Mode Imputer + StandardScaler + OneHotEncoder)",
+    "row_count_or_image_count": null,
+    "expected_columns": [
+      "Gender",
+      "Age",
+      "Height",
+      "Weight",
+      "NObeyesdad"
+    ],
+    "dataset_path": "D:\\python_ml_project\\data\\user_ml_projects\\datasets\\obesity_classification.csv",
+    "model_artifact_path": null,
+    "evaluation_status": "not_evaluated",
+    "notebook_caveat": "Notebook reports ~99.72% Random Forest accuracy, but some notebook cells evaluate on the full dataset rather than an isolated held-out test split. Reproducible pipeline here enforces stratified train/test split + training-fold preprocessing.",
+    "missing_requirements": "Upload ObesityDataSet_raw_and_data_sinthetic.csv (2,111 rows, 17 columns, target NObeyesdad).",
+    "reproducible_pipeline_available": true,
+    "evaluation_verified": false,
+    "latest_results": null,
+    "created_at": "2026-11-26 23:06:34",
+    "updated_at": "2026-11-26 23:06:34",
+    "notebook_available": true,
+    "raw_dataset_available": false,
+    "trained_model_available": false,
+    "status": "notebook_available_dataset_missing"
+  },
+  "pima_diabetes": {
+    "project_id": "pima_diabetes",
+    "project_name": "PIMA Indians Diabetes",
+    "notebook_filename": "pima-indians-diabetes(1).ipynb",
+    "dataset_name": "pima_diabetes_clean.csv / diabetes.csv",
+    "problem_type": "Binary Tabular Classification (Outcome 0/1)",
+    "feature_columns": [
+      "Pregnancies",
+      "Glucose",
+      "BloodPressure",
+      "SkinThickness",
+      "Insulin",
+      "BMI",
+      "DiabetesPedigreeFunction",
+      "Age"
+    ],
+    "target_column": "Outcome",
+    "algorithms": [
+      "logistic_regression",
+      "random_forest",
+      "decision_tree",
+      "svm_rbf",
+      "knn"
+    ],
+    "model_architecture": "Scikit-learn Pipeline (Zero-masked Median Imputer + StandardScaler fitted strictly on training folds)",
+    "row_count_or_image_count": 768,
+    "expected_columns": [
+      "Pregnancies",
+      "Glucose",
+      "BloodPressure",
+      "SkinThickness",
+      "Insulin",
+      "BMI",
+      "DiabetesPedigreeFunction",
+      "Age",
+      "Outcome"
+    ],
+    "dataset_path": "D:\\python_ml_project\\data\\processed\\pima_diabetes_clean.csv",
+    "model_artifact_path": "D:\\python_ml_project\\experiments\\user_projects\\pima_diabetes\\candidate_random_forest_d4a7bb.joblib",
+    "evaluation_status": "evaluated_candidate_isolated",
+    "notebook_caveat": "Notebook performs target-group median imputation before train/test split (target leakage risk). Reproducible pipeline here masks zero-coded missing values (Glucose, BloodPressure, SkinThickness, Insulin, BMI) and fits imputation/scaling strictly inside training folds, preserving the existing production PIMA model.",
+    "missing_requirements": null,
+    "reproducible_pipeline_available": true,
+    "evaluation_verified": true,
+    "latest_results": {
+      "best_algorithm": "random_forest",
+      "train_rows": 614,
+      "test_rows": 154,
+      "classes": [
+        "0",
+        "1"
+      ],
+      "results": [
+        {
+          "algorithm": "logistic_regression",
+          "cv_f1_mean": 0.7801,
+          "cv_f1_std": 0.0177,
+          "test_accuracy": 0.7078,
+          "test_precision": 0.6,
+          "test_recall": 0.5,
+          "test_f1": 0.5455,
+          "confusion_matrix": [
+            [
+              82,
+              18
+            ],
+            [
+              27,
+              27
+            ]
+          ]
+        },
+        {
+          "algorithm": "random_forest",
+          "cv_f1_mean": 0.7587,
+          "cv_f1_std": 0.0204,
+          "test_accuracy": 0.7468,
+          "test_precision": 0.6596,
+          "test_recall": 0.5741,
+          "test_f1": 0.6139,
+          "confusion_matrix": [
+            [
+              84,
+              16
+            ],
+            [
+              23,
+              31
+            ]
+          ]
+        }
+      ]
+    },
+    "created_at": "2026-11-26 23:06:34",
+    "updated_at": "2026-11-26 23:06:36",
+    "notebook_available": true,
+    "raw_dataset_available": true,
+    "trained_model_available": true,
+    "status": "evaluated_candidate_ready"
+  }
+}

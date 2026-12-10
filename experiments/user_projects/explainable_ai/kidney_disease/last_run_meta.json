@@ -1,0 +1,23 @@
+{
+  "model_id": "kidney_disease",
+  "model_fingerprint": "ce6bff36425be15f",
+  "explanation_method": "both",
+  "requested_class": 1,
+  "feature_names": [
+    "Bp",
+    "Sg",
+    "Al",
+    "Su",
+    "Rbc",
+    "Bu",
+    "Sc",
+    "Sod",
+    "Pot",
+    "Hemo",
+    "Wbcc",
+    "Rbcc",
+    "Htn"
+  ],
+  "execution_time_sec": 0.0765,
+  "status": "success"
+}

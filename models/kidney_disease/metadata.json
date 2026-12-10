@@ -1,0 +1,331 @@
+{
+  "task_key": "kidney_disease",
+  "title": "Chronic Kidney Disease (CKD)",
+  "dataset_name": "new_model.csv",
+  "dataset_version": "2026-11-25",
+  "model_name": "SVM (RBF)",
+  "model_version": "2.0.0",
+  "training_timestamp": "2026-11-25T05:31:03.075988+00:00",
+  "random_state": 42,
+  "train_rows": 320,
+  "test_rows": 80,
+  "feature_names": [
+    "Bp",
+    "Sg",
+    "Al",
+    "Su",
+    "Rbc",
+    "Bu",
+    "Sc",
+    "Sod",
+    "Pot",
+    "Hemo",
+    "Wbcc",
+    "Rbcc",
+    "Htn"
+  ],
+  "feature_order": [
+    "Bp",
+    "Sg",
+    "Al",
+    "Su",
+    "Rbc",
+    "Bu",
+    "Sc",
+    "Sod",
+    "Pot",
+    "Hemo",
+    "Wbcc",
+    "Rbcc",
+    "Htn"
+  ],
+  "target_mapping": {
+    "0": "Low CKD Risk",
+    "1": "Chronic Kidney Disease Risk"
+  },
+  "preprocessing_config": "ColumnTransformer(SimpleImputer+StandardScaler) inside Pipeline",
+  "cv_scores": {
+    "Baseline (Dummy)": {
+      "cv_f1_mean": 0.7692,
+      "cv_f1_std": 0.0,
+      "cv_f1_macro_mean": 0.3846,
+      "cv_balanced_acc_mean": 0.5,
+      "cv_roc_auc_mean": 0.5
+    },
+    "Logistic Regression": {
+      "cv_f1_mean": 0.9821,
+      "cv_f1_std": 0.0196,
+      "cv_f1_macro_mean": 0.977,
+      "cv_balanced_acc_mean": 0.9792,
+      "cv_roc_auc_mean": 0.9992
+    },
+    "Decision Tree": {
+      "cv_f1_mean": 0.9699,
+      "cv_f1_std": 0.0125,
+      "cv_f1_macro_mean": 0.96,
+      "cv_balanced_acc_mean": 0.9617,
+      "cv_roc_auc_mean": 0.9665
+    },
+    "Random Forest": {
+      "cv_f1_mean": 0.9877,
+      "cv_f1_std": 0.011,
+      "cv_f1_macro_mean": 0.9832,
+      "cv_balanced_acc_mean": 0.9808,
+      "cv_roc_auc_mean": 0.9994
+    },
+    "KNN (k=5)": {
+      "cv_f1_mean": 0.9773,
+      "cv_f1_std": 0.0148,
+      "cv_f1_macro_mean": 0.9702,
+      "cv_balanced_acc_mean": 0.9725,
+      "cv_roc_auc_mean": 0.9942
+    },
+    "SVM (RBF)": {
+      "cv_f1_mean": 0.9873,
+      "cv_f1_std": 0.0162,
+      "cv_f1_macro_mean": 0.9834,
+      "cv_balanced_acc_mean": 0.9842,
+      "cv_roc_auc_mean": 1.0
+    },
+    "Gradient Boosting": {
+      "cv_f1_mean": 0.9853,
+      "cv_f1_std": 0.0179,
+      "cv_f1_macro_mean": 0.9797,
+      "cv_balanced_acc_mean": 0.9767,
+      "cv_roc_auc_mean": 0.9985
+    }
+  },
+  "train_scores": {
+    "Baseline (Dummy)": {
+      "train_accuracy": 0.625,
+      "train_f1": 0.7692
+    },
+    "Logistic Regression": {
+      "train_accuracy": 0.9906,
+      "train_f1": 0.9925
+    },
+    "Decision Tree": {
+      "train_accuracy": 0.9938,
+      "train_f1": 0.995
+    },
+    "Random Forest": {
+      "train_accuracy": 1.0,
+      "train_f1": 1.0
+    },
+    "KNN (k=5)": {
+      "train_accuracy": 0.9844,
+      "train_f1": 0.9874
+    },
+    "SVM (RBF)": {
+      "train_accuracy": 0.9938,
+      "train_f1": 0.995
+    },
+    "Gradient Boosting": {
+      "train_accuracy": 1.0,
+      "train_f1": 1.0
+    }
+  },
+  "test_results": {
+    "Baseline (Dummy)": {
+      "accuracy": 0.625,
+      "precision": 0.625,
+      "recall_sensitivity": 1.0,
+      "specificity": 0.0,
+      "f1_score": 0.7692,
+      "roc_auc": 0.5,
+      "pr_auc": 0.625,
+      "brier_score": 0.375,
+      "confusion_matrix": [
+        [
+          0,
+          30
+        ],
+        [
+          0,
+          50
+        ]
+      ],
+      "tn": 0,
+      "fp": 30,
+      "fn": 0,
+      "tp": 50
+    },
+    "Logistic Regression": {
+      "accuracy": 0.975,
+      "precision": 1.0,
+      "recall_sensitivity": 0.96,
+      "specificity": 1.0,
+      "f1_score": 0.9796,
+      "roc_auc": 0.9973,
+      "pr_auc": 0.9984,
+      "brier_score": 0.0176,
+      "confusion_matrix": [
+        [
+          30,
+          0
+        ],
+        [
+          2,
+          48
+        ]
+      ],
+      "tn": 30,
+      "fp": 0,
+      "fn": 2,
+      "tp": 48
+    },
+    "Decision Tree": {
+      "accuracy": 0.9625,
+      "precision": 0.9796,
+      "recall_sensitivity": 0.96,
+      "specificity": 0.9667,
+      "f1_score": 0.9697,
+      "roc_auc": 0.973,
+      "pr_auc": 0.9725,
+      "brier_score": 0.0281,
+      "confusion_matrix": [
+        [
+          29,
+          1
+        ],
+        [
+          2,
+          48
+        ]
+      ],
+      "tn": 29,
+      "fp": 1,
+      "fn": 2,
+      "tp": 48
+    },
+    "Random Forest": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall_sensitivity": 1.0,
+      "specificity": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "brier_score": 0.0084,
+      "confusion_matrix": [
+        [
+          30,
+          0
+        ],
+        [
+          0,
+          50
+        ]
+      ],
+      "tn": 30,
+      "fp": 0,
+      "fn": 0,
+      "tp": 50
+    },
+    "KNN (k=5)": {
+      "accuracy": 0.975,
+      "precision": 1.0,
+      "recall_sensitivity": 0.96,
+      "specificity": 1.0,
+      "f1_score": 0.9796,
+      "roc_auc": 0.9843,
+      "pr_auc": 0.9897,
+      "brier_score": 0.026,
+      "confusion_matrix": [
+        [
+          30,
+          0
+        ],
+        [
+          2,
+          48
+        ]
+      ],
+      "tn": 30,
+      "fp": 0,
+      "fn": 2,
+      "tp": 48
+    },
+    "SVM (RBF)": {
+      "accuracy": 0.975,
+      "precision": 1.0,
+      "recall_sensitivity": 0.96,
+      "specificity": 1.0,
+      "f1_score": 0.9796,
+      "roc_auc": 0.9973,
+      "pr_auc": 0.9984,
+      "brier_score": 0.017,
+      "confusion_matrix": [
+        [
+          30,
+          0
+        ],
+        [
+          2,
+          48
+        ]
+      ],
+      "tn": 30,
+      "fp": 0,
+      "fn": 2,
+      "tp": 48
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.9875,
+      "precision": 1.0,
+      "recall_sensitivity": 0.98,
+      "specificity": 1.0,
+      "f1_score": 0.9899,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "brier_score": 0.0056,
+      "confusion_matrix": [
+        [
+          30,
+          0
+        ],
+        [
+          1,
+          49
+        ]
+      ],
+      "tn": 30,
+      "fp": 0,
+      "fn": 1,
+      "tp": 49
+    }
+  },
+  "best_test_metrics": {
+    "accuracy": 0.975,
+    "precision": 1.0,
+    "recall_sensitivity": 0.96,
+    "specificity": 1.0,
+    "f1_score": 0.9796,
+    "roc_auc": 0.9973,
+    "pr_auc": 0.9984,
+    "brier_score": 0.017,
+    "confusion_matrix": [
+      [
+        30,
+        0
+      ],
+      [
+        2,
+        48
+      ]
+    ],
+    "tn": 30,
+    "fp": 0,
+    "fn": 2,
+    "tp": 48
+  },
+  "dependency_versions": {
+    "python": "3.12.0",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  },
+  "notes": "CAVEAT: Source file new_model.csv was pre-imputed with global dataset means prior to release (e.g., Sod=137.53, Wbcc=8406.0), which may mildly inflate test separation.",
+  "status": "active"
+}

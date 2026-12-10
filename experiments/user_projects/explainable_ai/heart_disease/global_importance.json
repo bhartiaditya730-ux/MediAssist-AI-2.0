@@ -1,0 +1,63 @@
+{
+  "model_id": "heart_disease",
+  "model_fingerprint": "bb6fa4c68a320126",
+  "explainer_name": "KernelExplainer",
+  "sample_count": 25,
+  "explained_class_index": 1,
+  "explained_class_label": "Elevated Risk (1)",
+  "global_importance": [
+    {
+      "feature": "cp",
+      "mean_abs_shap": 0.087221
+    },
+    {
+      "feature": "exang",
+      "mean_abs_shap": 0.061803
+    },
+    {
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.05907
+    },
+    {
+      "feature": "age",
+      "mean_abs_shap": 0.054539
+    },
+    {
+      "feature": "sex",
+      "mean_abs_shap": 0.037684
+    },
+    {
+      "feature": "thalach",
+      "mean_abs_shap": 0.036958
+    },
+    {
+      "feature": "thal",
+      "mean_abs_shap": 0.030095
+    },
+    {
+      "feature": "slope",
+      "mean_abs_shap": 0.020908
+    },
+    {
+      "feature": "chol",
+      "mean_abs_shap": 0.017009
+    },
+    {
+      "feature": "fbs",
+      "mean_abs_shap": 0.016428
+    },
+    {
+      "feature": "trestbps",
+      "mean_abs_shap": 0.010032
+    },
+    {
+      "feature": "ca",
+      "mean_abs_shap": 0.009633
+    },
+    {
+      "feature": "restecg",
+      "mean_abs_shap": 0.006182
+    }
+  ],
+  "execution_time_sec": 2.1535
+}

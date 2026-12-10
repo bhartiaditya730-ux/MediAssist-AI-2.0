@@ -1,0 +1,18 @@
+{
+  "model_id": "nhanes_cardiometabolic",
+  "model_fingerprint": "8572731c1027cbec",
+  "explanation_method": "both",
+  "requested_class": 1,
+  "feature_names": [
+    "RIDAGEYR",
+    "gender",
+    "BMXBMI",
+    "BMXWAIST",
+    "BPXSY1",
+    "BPXDI1",
+    "LBXTC",
+    "LBDHDD"
+  ],
+  "execution_time_sec": 0.0683,
+  "status": "success"
+}

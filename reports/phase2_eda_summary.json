@@ -1,0 +1,1246 @@
+{
+  "heart_disease": {
+    "combined": {
+      "name": "heart_disease_combined.csv",
+      "rows": 920,
+      "cols": 15,
+      "columns": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal",
+        "target",
+        "source"
+      ],
+      "dtypes": {
+        "age": "float64",
+        "sex": "float64",
+        "cp": "float64",
+        "trestbps": "float64",
+        "chol": "float64",
+        "fbs": "float64",
+        "restecg": "float64",
+        "thalach": "float64",
+        "exang": "float64",
+        "oldpeak": "float64",
+        "slope": "float64",
+        "ca": "float64",
+        "thal": "float64",
+        "target": "int64",
+        "source": "str"
+      },
+      "numeric_cols": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal",
+        "target"
+      ],
+      "categorical_cols": [
+        "source"
+      ],
+      "missing_total": 1759,
+      "missing_by_col": {
+        "trestbps": {
+          "count": 59,
+          "pct": 6.41
+        },
+        "chol": {
+          "count": 30,
+          "pct": 3.26
+        },
+        "fbs": {
+          "count": 90,
+          "pct": 9.78
+        },
+        "restecg": {
+          "count": 2,
+          "pct": 0.22
+        },
+        "thalach": {
+          "count": 55,
+          "pct": 5.98
+        },
+        "exang": {
+          "count": 55,
+          "pct": 5.98
+        },
+        "oldpeak": {
+          "count": 62,
+          "pct": 6.74
+        },
+        "slope": {
+          "count": 309,
+          "pct": 33.59
+        },
+        "ca": {
+          "count": 611,
+          "pct": 66.41
+        },
+        "thal": {
+          "count": 486,
+          "pct": 52.83
+        }
+      },
+      "duplicates": 2,
+      "unique_counts": {
+        "age": 50,
+        "sex": 2,
+        "cp": 4,
+        "trestbps": 61,
+        "chol": 217,
+        "fbs": 2,
+        "restecg": 3,
+        "thalach": 119,
+        "exang": 2,
+        "oldpeak": 53,
+        "slope": 3,
+        "ca": 4,
+        "thal": 3,
+        "target": 2,
+        "source": 4
+      },
+      "iqr_outliers": {
+        "age": 0,
+        "sex": 0,
+        "cp": 46,
+        "trestbps": 28,
+        "chol": 183,
+        "fbs": 0,
+        "restecg": 0,
+        "thalach": 2,
+        "exang": 0,
+        "oldpeak": 16,
+        "slope": 0,
+        "ca": 20,
+        "thal": 0
+      },
+      "target_col": "target",
+      "target_dist": {
+        "1": 509,
+        "0": 411
+      },
+      "target_pct": {
+        "1": 55.33,
+        "0": 44.67
+      },
+      "numeric_summary": {
+        "age": {
+          "mean": 53.511,
+          "std": 9.425,
+          "min": 28.0,
+          "50%": 54.0,
+          "max": 77.0
+        },
+        "sex": {
+          "mean": 0.789,
+          "std": 0.408,
+          "min": 0.0,
+          "50%": 1.0,
+          "max": 1.0
+        },
+        "cp": {
+          "mean": 3.25,
+          "std": 0.931,
+          "min": 1.0,
+          "50%": 4.0,
+          "max": 4.0
+        },
+        "trestbps": {
+          "mean": 132.132,
+          "std": 19.066,
+          "min": 0.0,
+          "50%": 130.0,
+          "max": 200.0
+        },
+        "chol": {
+          "mean": 199.13,
+          "std": 110.781,
+          "min": 0.0,
+          "50%": 223.0,
+          "max": 603.0
+        },
+        "fbs": {
+          "mean": 0.166,
+          "std": 0.373,
+          "min": 0.0,
+          "50%": 0.0,
+          "max": 1.0
+        },
+        "restecg": {
+          "mean": 0.605,
+          "std": 0.806,
+          "min": 0.0,
+          "50%": 0.0,
+          "max": 2.0
+        },
+        "thalach": {
+          "mean": 137.546,
+          "std": 25.926,
+          "min": 60.0,
+          "50%": 140.0,
+          "max": 202.0
+        },
+        "exang": {
+          "mean": 0.39,
+          "std": 0.488,
+          "min": 0.0,
+          "50%": 0.0,
+          "max": 1.0
+        },
+        "oldpeak": {
+          "mean": 0.879,
+          "std": 1.091,
+          "min": -2.6,
+          "50%": 0.5,
+          "max": 6.2
+        },
+        "slope": {
+          "mean": 1.771,
+          "std": 0.619,
+          "min": 1.0,
+          "50%": 2.0,
+          "max": 3.0
+        },
+        "ca": {
+          "mean": 0.676,
+          "std": 0.936,
+          "min": 0.0,
+          "50%": 0.0,
+          "max": 3.0
+        },
+        "thal": {
+          "mean": 5.088,
+          "std": 1.919,
+          "min": 3.0,
+          "50%": 6.0,
+          "max": 7.0
+        },
+        "target": {
+          "mean": 0.553,
+          "std": 0.497,
+          "min": 0.0,
+          "50%": 1.0,
+          "max": 1.0
+        }
+      }
+    },
+    "cleveland": {
+      "name": "heart_disease_cleveland.csv",
+      "rows": 303,
+      "cols": 14,
+      "columns": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal",
+        "target"
+      ],
+      "dtypes": {
+        "age": "float64",
+        "sex": "float64",
+        "cp": "float64",
+        "trestbps": "float64",
+        "chol": "float64",
+        "fbs": "float64",
+        "restecg": "float64",
+        "thalach": "float64",
+        "exang": "float64",
+        "oldpeak": "float64",
+        "slope": "float64",
+        "ca": "float64",
+        "thal": "float64",
+        "target": "int64"
+      },
+      "numeric_cols": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal",
+        "target"
+      ],
+      "categorical_cols": [],
+      "missing_total": 6,
+      "missing_by_col": {
+        "ca": {
+          "count": 4,
+          "pct": 1.32
+        },
+        "thal": {
+          "count": 2,
+          "pct": 0.66
+        }
+      },
+      "duplicates": 0,
+      "unique_counts": {
+        "age": 41,
+        "sex": 2,
+        "cp": 4,
+        "trestbps": 50,
+        "chol": 152,
+        "fbs": 2,
+        "restecg": 3,
+        "thalach": 91,
+        "exang": 2,
+        "oldpeak": 40,
+        "slope": 3,
+        "ca": 4,
+        "thal": 3,
+        "target": 2
+      },
+      "iqr_outliers": {
+        "age": 0,
+        "sex": 0,
+        "cp": 23,
+        "trestbps": 9,
+        "chol": 5,
+        "fbs": 0,
+        "restecg": 0,
+        "thalach": 1,
+        "exang": 0,
+        "oldpeak": 5,
+        "slope": 0,
+        "ca": 20,
+        "thal": 0
+      },
+      "target_col": "target",
+      "target_dist": {
+        "0": 164,
+        "1": 139
+      },
+      "target_pct": {
+        "0": 54.13,
+        "1": 45.87
+      },
+      "numeric_summary": {
+        "age": {
+          "mean": 54.439,
+          "std": 9.039,
+          "min": 29.0,
+          "50%": 56.0,
+          "max": 77.0
+        },
+        "sex": {
+          "mean": 0.68,
+          "std": 0.467,
+          "min": 0.0,
+          "50%": 1.0,
+          "max": 1.0
+        },
+        "cp": {
+          "mean": 3.158,
+          "std": 0.96,
+          "min": 1.0,
+          "50%": 3.0,
+          "max": 4.0
+        },
+        "trestbps": {
+          "mean": 131.69,
+          "std": 17.6,
+          "min": 94.0,
+          "50%": 130.0,
+          "max": 200.0
+        },
+        "chol": {
+          "mean": 246.693,
+          "std": 51.777,
+          "min": 126.0,
+          "50%": 241.0,
+          "max": 564.0
+        },
+        "fbs": {
+          "mean": 0.149,
+          "std": 0.356,
+          "min": 0.0,
+          "50%": 0.0,
+          "max": 1.0
+        },
+        "restecg": {
+          "mean": 0.99,
+          "std": 0.995,
+          "min": 0.0,
+          "50%": 1.0,
+          "max": 2.0
+        },
+        "thalach": {
+          "mean": 149.607,
+          "std": 22.875,
+          "min": 71.0,
+          "50%": 153.0,
+          "max": 202.0
+        },
+        "exang": {
+          "mean": 0.327,
+          "std": 0.47,
+          "min": 0.0,
+          "50%": 0.0,
+          "max": 1.0
+        },
+        "oldpeak": {
+          "mean": 1.04,
+          "std": 1.161,
+          "min": 0.0,
+          "50%": 0.8,
+          "max": 6.2
+        },
+        "slope": {
+          "mean": 1.601,
+          "std": 0.616,
+          "min": 1.0,
+          "50%": 2.0,
+          "max": 3.0
+        },
+        "ca": {
+          "mean": 0.672,
+          "std": 0.937,
+          "min": 0.0,
+          "50%": 0.0,
+          "max": 3.0
+        },
+        "thal": {
+          "mean": 4.734,
+          "std": 1.94,
+          "min": 3.0,
+          "50%": 3.0,
+          "max": 7.0
+        },
+        "target": {
+          "mean": 0.459,
+          "std": 0.499,
+          "min": 0.0,
+          "50%": 0.0,
+          "max": 1.0
+        }
+      }
+    },
+    "cleveland_exact_match": true,
+    "cleveland_unique_row_overlap": 303,
+    "source_breakdown": {
+      "cleveland": {
+        "rows": 303,
+        "target_1_pct": 45.87,
+        "chol_zero_count": 0,
+        "trestbps_zero_count": 0,
+        "missing_ca": 4,
+        "missing_thal": 2,
+        "missing_slope": 0
+      },
+      "hungarian": {
+        "rows": 294,
+        "target_1_pct": 36.05,
+        "chol_zero_count": 0,
+        "trestbps_zero_count": 0,
+        "missing_ca": 291,
+        "missing_thal": 266,
+        "missing_slope": 190
+      },
+      "switzerland": {
+        "rows": 123,
+        "target_1_pct": 93.5,
+        "chol_zero_count": 123,
+        "trestbps_zero_count": 0,
+        "missing_ca": 118,
+        "missing_thal": 52,
+        "missing_slope": 17
+      },
+      "va": {
+        "rows": 200,
+        "target_1_pct": 74.5,
+        "chol_zero_count": 49,
+        "trestbps_zero_count": 1,
+        "missing_ca": 198,
+        "missing_thal": 166,
+        "missing_slope": 102
+      }
+    }
+  },
+  "pima_diabetes": {
+    "profile": {
+      "name": "diabetes.csv",
+      "rows": 768,
+      "cols": 9,
+      "columns": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age",
+        "Outcome"
+      ],
+      "dtypes": {
+        "Pregnancies": "int64",
+        "Glucose": "int64",
+        "BloodPressure": "int64",
+        "SkinThickness": "int64",
+        "Insulin": "int64",
+        "BMI": "float64",
+        "DiabetesPedigreeFunction": "float64",
+        "Age": "int64",
+        "Outcome": "int64"
+      },
+      "numeric_cols": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age",
+        "Outcome"
+      ],
+      "categorical_cols": [],
+      "missing_total": 0,
+      "missing_by_col": {},
+      "duplicates": 0,
+      "unique_counts": {
+        "Pregnancies": 17,
+        "Glucose": 136,
+        "BloodPressure": 47,
+        "SkinThickness": 51,
+        "Insulin": 186,
+        "BMI": 248,
+        "DiabetesPedigreeFunction": 517,
+        "Age": 52,
+        "Outcome": 2
+      },
+      "iqr_outliers": {
+        "Pregnancies": 4,
+        "Glucose": 5,
+        "BloodPressure": 45,
+        "SkinThickness": 1,
+        "Insulin": 34,
+        "BMI": 19,
+        "DiabetesPedigreeFunction": 29,
+        "Age": 9
+      },
+      "target_col": "Outcome",
+      "target_dist": {
+        "0": 500,
+        "1": 268
+      },
+      "target_pct": {
+        "0": 65.1,
+        "1": 34.9
+      },
+      "numeric_summary": {
+        "Pregnancies": {
+          "mean": 3.845,
+          "std": 3.37,
+          "min": 0.0,
+          "50%": 3.0,
+          "max": 17.0
+        },
+        "Glucose": {
+          "mean": 120.895,
+          "std": 31.973,
+          "min": 0.0,
+          "50%": 117.0,
+          "max": 199.0
+        },
+        "BloodPressure": {
+          "mean": 69.105,
+          "std": 19.356,
+          "min": 0.0,
+          "50%": 72.0,
+          "max": 122.0
+        },
+        "SkinThickness": {
+          "mean": 20.536,
+          "std": 15.952,
+          "min": 0.0,
+          "50%": 23.0,
+          "max": 99.0
+        },
+        "Insulin": {
+          "mean": 79.799,
+          "std": 115.244,
+          "min": 0.0,
+          "50%": 30.5,
+          "max": 846.0
+        },
+        "BMI": {
+          "mean": 31.993,
+          "std": 7.884,
+          "min": 0.0,
+          "50%": 32.0,
+          "max": 67.1
+        },
+        "DiabetesPedigreeFunction": {
+          "mean": 0.472,
+          "std": 0.331,
+          "min": 0.078,
+          "50%": 0.372,
+          "max": 2.42
+        },
+        "Age": {
+          "mean": 33.241,
+          "std": 11.76,
+          "min": 21.0,
+          "50%": 29.0,
+          "max": 81.0
+        },
+        "Outcome": {
+          "mean": 0.349,
+          "std": 0.477,
+          "min": 0.0,
+          "50%": 0.0,
+          "max": 1.0
+        }
+      }
+    },
+    "invalid_zero_counts": {
+      "Glucose": {
+        "count": 5,
+        "pct": 0.65
+      },
+      "BloodPressure": {
+        "count": 35,
+        "pct": 4.56
+      },
+      "SkinThickness": {
+        "count": 227,
+        "pct": 29.56
+      },
+      "Insulin": {
+        "count": 374,
+        "pct": 48.7
+      },
+      "BMI": {
+        "count": 11,
+        "pct": 1.43
+      }
+    }
+  },
+  "ilpd_liver": {
+    "profile": {
+      "name": "Indian Liver Patient Dataset (ILPD).csv",
+      "rows": 583,
+      "cols": 11,
+      "columns": [
+        "age",
+        "gender",
+        "tot_bilirubin",
+        "direct_bilirubin",
+        "tot_proteins",
+        "albumin",
+        "ag_ratio",
+        "sgpt",
+        "sgot",
+        "alkphos",
+        "is_patient"
+      ],
+      "dtypes": {
+        "age": "int64",
+        "gender": "str",
+        "tot_bilirubin": "float64",
+        "direct_bilirubin": "float64",
+        "tot_proteins": "int64",
+        "albumin": "int64",
+        "ag_ratio": "int64",
+        "sgpt": "float64",
+        "sgot": "float64",
+        "alkphos": "float64",
+        "is_patient": "int64"
+      },
+      "numeric_cols": [
+        "age",
+        "tot_bilirubin",
+        "direct_bilirubin",
+        "tot_proteins",
+        "albumin",
+        "ag_ratio",
+        "sgpt",
+        "sgot",
+        "alkphos",
+        "is_patient"
+      ],
+      "categorical_cols": [
+        "gender"
+      ],
+      "missing_total": 4,
+      "missing_by_col": {
+        "alkphos": {
+          "count": 4,
+          "pct": 0.69
+        }
+      },
+      "duplicates": 13,
+      "unique_counts": {
+        "age": 72,
+        "gender": 2,
+        "tot_bilirubin": 113,
+        "direct_bilirubin": 80,
+        "tot_proteins": 263,
+        "albumin": 152,
+        "ag_ratio": 177,
+        "sgpt": 58,
+        "sgot": 40,
+        "alkphos": 69,
+        "is_patient": 2
+      },
+      "iqr_outliers": {
+        "age": 0,
+        "tot_bilirubin": 84,
+        "direct_bilirubin": 81,
+        "tot_proteins": 69,
+        "albumin": 73,
+        "ag_ratio": 66,
+        "sgpt": 8,
+        "sgot": 0,
+        "alkphos": 10
+      },
+      "target_col": "is_patient",
+      "target_dist": {
+        "1": 416,
+        "2": 167
+      },
+      "target_pct": {
+        "1": 71.36,
+        "2": 28.64
+      },
+      "numeric_summary": {
+        "age": {
+          "mean": 44.746,
+          "std": 16.19,
+          "min": 4.0,
+          "50%": 45.0,
+          "max": 90.0
+        },
+        "tot_bilirubin": {
+          "mean": 3.299,
+          "std": 6.21,
+          "min": 0.4,
+          "50%": 1.0,
+          "max": 75.0
+        },
+        "direct_bilirubin": {
+          "mean": 1.486,
+          "std": 2.808,
+          "min": 0.1,
+          "50%": 0.3,
+          "max": 19.7
+        },
+        "tot_proteins": {
+          "mean": 290.576,
+          "std": 242.938,
+          "min": 63.0,
+          "50%": 208.0,
+          "max": 2110.0
+        },
+        "albumin": {
+          "mean": 80.714,
+          "std": 182.62,
+          "min": 10.0,
+          "50%": 35.0,
+          "max": 2000.0
+        },
+        "ag_ratio": {
+          "mean": 109.911,
+          "std": 288.919,
+          "min": 10.0,
+          "50%": 42.0,
+          "max": 4929.0
+        },
+        "sgpt": {
+          "mean": 6.483,
+          "std": 1.085,
+          "min": 2.7,
+          "50%": 6.6,
+          "max": 9.6
+        },
+        "sgot": {
+          "mean": 3.142,
+          "std": 0.796,
+          "min": 0.9,
+          "50%": 3.1,
+          "max": 5.5
+        },
+        "alkphos": {
+          "mean": 0.947,
+          "std": 0.32,
+          "min": 0.3,
+          "50%": 0.93,
+          "max": 2.8
+        },
+        "is_patient": {
+          "mean": 1.286,
+          "std": 0.452,
+          "min": 1.0,
+          "50%": 1.0,
+          "max": 2.0
+        }
+      },
+      "gender_dist": {
+        "Male": 441,
+        "Female": 142
+      }
+    },
+    "observed_medians": {
+      "age": 45.0,
+      "tot_bilirubin": 1.0,
+      "direct_bilirubin": 0.3,
+      "tot_proteins": 208.0,
+      "albumin": 35.0,
+      "ag_ratio": 42.0,
+      "sgpt": 6.6,
+      "sgot": 3.1,
+      "alkphos": 0.93,
+      "is_patient": 1.0
+    }
+  },
+  "kidney_ckd": {
+    "profile": {
+      "name": "new_model.csv",
+      "rows": 400,
+      "cols": 14,
+      "columns": [
+        "Bp",
+        "Sg",
+        "Al",
+        "Su",
+        "Rbc",
+        "Bu",
+        "Sc",
+        "Sod",
+        "Pot",
+        "Hemo",
+        "Wbcc",
+        "Rbcc",
+        "Htn",
+        "Class"
+      ],
+      "dtypes": {
+        "Bp": "float64",
+        "Sg": "float64",
+        "Al": "float64",
+        "Su": "float64",
+        "Rbc": "float64",
+        "Bu": "float64",
+        "Sc": "float64",
+        "Sod": "float64",
+        "Pot": "float64",
+        "Hemo": "float64",
+        "Wbcc": "float64",
+        "Rbcc": "float64",
+        "Htn": "float64",
+        "Class": "int64"
+      },
+      "numeric_cols": [
+        "Bp",
+        "Sg",
+        "Al",
+        "Su",
+        "Rbc",
+        "Bu",
+        "Sc",
+        "Sod",
+        "Pot",
+        "Hemo",
+        "Wbcc",
+        "Rbcc",
+        "Htn",
+        "Class"
+      ],
+      "categorical_cols": [],
+      "missing_total": 0,
+      "missing_by_col": {},
+      "duplicates": 0,
+      "unique_counts": {
+        "Bp": 11,
+        "Sg": 5,
+        "Al": 6,
+        "Su": 6,
+        "Rbc": 2,
+        "Bu": 118,
+        "Sc": 85,
+        "Sod": 35,
+        "Pot": 41,
+        "Hemo": 116,
+        "Wbcc": 90,
+        "Rbcc": 46,
+        "Htn": 3,
+        "Class": 2
+      },
+      "iqr_outliers": {
+        "Bp": 36,
+        "Sg": 7,
+        "Al": 0,
+        "Su": 0,
+        "Rbc": 0,
+        "Bu": 41,
+        "Sc": 44,
+        "Sod": 18,
+        "Pot": 14,
+        "Hemo": 2,
+        "Wbcc": 17,
+        "Rbcc": 75,
+        "Htn": 0
+      },
+      "target_col": "Class",
+      "target_dist": {
+        "1": 250,
+        "0": 150
+      },
+      "target_pct": {
+        "1": 62.5,
+        "0": 37.5
+      },
+      "numeric_summary": {
+        "Bp": {
+          "mean": 76.455,
+          "std": 13.477,
+          "min": 50.0,
+          "50%": 78.0,
+          "max": 180.0
+        },
+        "Sg": {
+          "mean": 1.018,
+          "std": 0.005,
+          "min": 1.005,
+          "50%": 1.02,
+          "max": 1.025
+        },
+        "Al": {
+          "mean": 1.015,
+          "std": 1.272,
+          "min": 0.0,
+          "50%": 1.0,
+          "max": 5.0
+        },
+        "Su": {
+          "mean": 0.395,
+          "std": 1.04,
+          "min": 0.0,
+          "50%": 0.0,
+          "max": 5.0
+        },
+        "Rbc": {
+          "mean": 0.882,
+          "std": 0.322,
+          "min": 0.0,
+          "50%": 1.0,
+          "max": 1.0
+        },
+        "Bu": {
+          "mean": 57.406,
+          "std": 49.286,
+          "min": 1.5,
+          "50%": 44.0,
+          "max": 391.0
+        },
+        "Sc": {
+          "mean": 3.072,
+          "std": 5.617,
+          "min": 0.4,
+          "50%": 1.4,
+          "max": 76.0
+        },
+        "Sod": {
+          "mean": 137.529,
+          "std": 9.204,
+          "min": 4.5,
+          "50%": 137.53,
+          "max": 163.0
+        },
+        "Pot": {
+          "mean": 4.628,
+          "std": 2.82,
+          "min": 2.5,
+          "50%": 4.63,
+          "max": 47.0
+        },
+        "Hemo": {
+          "mean": 12.527,
+          "std": 2.716,
+          "min": 3.1,
+          "50%": 12.53,
+          "max": 17.8
+        },
+        "Wbcc": {
+          "mean": 8406.09,
+          "std": 2523.22,
+          "min": 2200.0,
+          "50%": 8406.0,
+          "max": 26400.0
+        },
+        "Rbcc": {
+          "mean": 4.708,
+          "std": 0.84,
+          "min": 2.1,
+          "50%": 4.71,
+          "max": 8.0
+        },
+        "Htn": {
+          "mean": 0.369,
+          "std": 0.482,
+          "min": 0.0,
+          "50%": 0.0,
+          "max": 1.0
+        },
+        "Class": {
+          "mean": 0.625,
+          "std": 0.485,
+          "min": 0.0,
+          "50%": 1.0,
+          "max": 1.0
+        }
+      }
+    },
+    "top_repeated_values": {
+      "Bp": [
+        {
+          "value": 80.0,
+          "count": 116
+        },
+        {
+          "value": 70.0,
+          "count": 112
+        }
+      ],
+      "Sg": [
+        {
+          "value": 1.02,
+          "count": 153
+        },
+        {
+          "value": 1.01,
+          "count": 84
+        }
+      ],
+      "Al": [
+        {
+          "value": 0.0,
+          "count": 199
+        },
+        {
+          "value": 1.0,
+          "count": 90
+        }
+      ],
+      "Su": [
+        {
+          "value": 0.0,
+          "count": 339
+        },
+        {
+          "value": 2.0,
+          "count": 18
+        }
+      ],
+      "Rbc": [
+        {
+          "value": 1.0,
+          "count": 353
+        },
+        {
+          "value": 0.0,
+          "count": 47
+        }
+      ],
+      "Bu": [
+        {
+          "value": 57.0,
+          "count": 20
+        },
+        {
+          "value": 46.0,
+          "count": 15
+        }
+      ],
+      "Sc": [
+        {
+          "value": 1.2,
+          "count": 40
+        },
+        {
+          "value": 1.1,
+          "count": 24
+        }
+      ],
+      "Sod": [
+        {
+          "value": 137.53,
+          "count": 87
+        },
+        {
+          "value": 135.0,
+          "count": 40
+        }
+      ],
+      "Pot": [
+        {
+          "value": 4.63,
+          "count": 88
+        },
+        {
+          "value": 5.0,
+          "count": 30
+        }
+      ],
+      "Hemo": [
+        {
+          "value": 12.53,
+          "count": 52
+        },
+        {
+          "value": 15.0,
+          "count": 16
+        }
+      ],
+      "Wbcc": [
+        {
+          "value": 8406.0,
+          "count": 106
+        },
+        {
+          "value": 9800.0,
+          "count": 11
+        }
+      ],
+      "Rbcc": [
+        {
+          "value": 4.71,
+          "count": 131
+        },
+        {
+          "value": 5.2,
+          "count": 18
+        }
+      ],
+      "Htn": [
+        {
+          "value": 0.0,
+          "count": 251
+        },
+        {
+          "value": 1.0,
+          "count": 147
+        }
+      ]
+    }
+  },
+  "nhanes": {
+    "components": {
+      "demographic": {
+        "rows": 10175,
+        "cols": 47,
+        "unique_seqn": 10175,
+        "duplicate_seqn_rows": 0,
+        "missing_cells_pct": 17.17,
+        "survey_cycles": {
+          "8": 10175
+        }
+      },
+      "examination": {
+        "rows": 9813,
+        "cols": 224,
+        "unique_seqn": 9813,
+        "duplicate_seqn_rows": 0,
+        "missing_cells_pct": 46.18,
+        "BMXBMI_non_null": 9055,
+        "BPXSY1_non_null": 7172,
+        "BPXDI1_non_null": 7172
+      },
+      "labs": {
+        "rows": 9813,
+        "cols": 424,
+        "unique_seqn": 9813,
+        "duplicate_seqn_rows": 0,
+        "missing_cells_pct": 61.14,
+        "LBXGH_non_null": 6643,
+        "LBXTC_non_null": 7624,
+        "LBDHDD_non_null": 7624,
+        "LBXSCR_non_null": 6553
+      },
+      "diet": {
+        "rows": 9813,
+        "cols": 168,
+        "unique_seqn": 9813,
+        "duplicate_seqn_rows": 0,
+        "missing_cells_pct": 42.76
+      },
+      "questionnaire": {
+        "rows": 10175,
+        "cols": 953,
+        "unique_seqn": 10175,
+        "duplicate_seqn_rows": 0,
+        "missing_cells_pct": 76.34,
+        "DIQ010_dist": {
+          "2.0": 8841,
+          "1.0": 737,
+          "nan": 406,
+          "3.0": 185,
+          "9.0": 5,
+          "7.0": 1
+        },
+        "BPQ020_dist": {
+          "2.0": 4285,
+          "nan": 3711,
+          "1.0": 2174,
+          "9.0": 5
+        },
+        "MCQ160B_dist": {
+          "2.0": 5579,
+          "nan": 4406,
+          "1.0": 182,
+          "9.0": 8
+        },
+        "MCQ160F_dist": {
+          "2.0": 5562,
+          "nan": 4406,
+          "1.0": 202,
+          "9.0": 5
+        }
+      },
+      "medications": {
+        "rows": 20194,
+        "cols": 13,
+        "unique_seqn": 10175,
+        "duplicate_seqn_rows": 10019,
+        "missing_cells_pct": 46.68
+      }
+    },
+    "common_seqn_all_6": 9813,
+    "common_seqn_core_5": 9813
+  }
+}

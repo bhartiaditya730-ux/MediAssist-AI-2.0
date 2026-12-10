@@ -1,0 +1,185 @@
+{
+  "model_id": "resnet18",
+  "hardware": "cpu",
+  "training_time_sec": 339.42,
+  "epochs_trained": 2,
+  "best_val_macro_f1": 0.8547,
+  "generalization_gap": -0.0824,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.882,
+      "val_loss": 1.6413,
+      "train_acc": 0.3044,
+      "val_acc": 0.4213,
+      "val_macro_f1": 0.3862
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6322,
+      "val_loss": 0.4065,
+      "train_acc": 0.7747,
+      "val_acc": 0.8538,
+      "val_macro_f1": 0.8547
+    }
+  ],
+  "test_metrics": {
+    "loss": 0.3927,
+    "accuracy": 0.8571,
+    "macro_precision": 0.838,
+    "macro_recall": 0.8391,
+    "macro_f1": 0.8333,
+    "weighted_f1": 0.8591,
+    "roc_auc_ovr": 0.9866,
+    "confusion_matrix": [
+      [
+        133,
+        1,
+        7,
+        25,
+        9,
+        7,
+        0,
+        0
+      ],
+      [
+        7,
+        433,
+        11,
+        9,
+        1,
+        1,
+        5,
+        0
+      ],
+      [
+        1,
+        0,
+        220,
+        2,
+        0,
+        0,
+        2,
+        7
+      ],
+      [
+        8,
+        2,
+        44,
+        304,
+        10,
+        56,
+        10,
+        0
+      ],
+      [
+        6,
+        0,
+        33,
+        2,
+        138,
+        1,
+        1,
+        1
+      ],
+      [
+        6,
+        0,
+        5,
+        35,
+        6,
+        158,
+        3,
+        0
+      ],
+      [
+        3,
+        0,
+        20,
+        6,
+        0,
+        1,
+        470,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        340
+      ]
+    ],
+    "per_class_report": {
+      "basophil": {
+        "precision": 0.8109756097560976,
+        "recall": 0.7307692307692307,
+        "f1-score": 0.7687861271676301,
+        "support": 182.0
+      },
+      "eosinophil": {
+        "precision": 0.9931192660550459,
+        "recall": 0.9271948608137045,
+        "f1-score": 0.9590254706533776,
+        "support": 467.0
+      },
+      "erythroblast": {
+        "precision": 0.625,
+        "recall": 0.9482758620689655,
+        "f1-score": 0.7534246575342466,
+        "support": 232.0
+      },
+      "ig": {
+        "precision": 0.793733681462141,
+        "recall": 0.7004608294930875,
+        "f1-score": 0.7441860465116279,
+        "support": 434.0
+      },
+      "lymphocyte": {
+        "precision": 0.8414634146341463,
+        "recall": 0.7582417582417582,
+        "f1-score": 0.7976878612716763,
+        "support": 182.0
+      },
+      "monocyte": {
+        "precision": 0.7053571428571429,
+        "recall": 0.7417840375586855,
+        "f1-score": 0.7231121281464531,
+        "support": 213.0
+      },
+      "neutrophil": {
+        "precision": 0.9572301425661914,
+        "recall": 0.94,
+        "f1-score": 0.9485368314833501,
+        "support": 500.0
+      },
+      "platelet": {
+        "precision": 0.9770114942528736,
+        "recall": 0.9659090909090909,
+        "f1-score": 0.9714285714285714,
+        "support": 352.0
+      },
+      "accuracy": 0.8571428571428571,
+      "macro avg": {
+        "precision": 0.8379863439479548,
+        "recall": 0.8390794587318153,
+        "f1-score": 0.8332734617746167,
+        "support": 2562.0
+      },
+      "weighted avg": {
+        "precision": 0.8691550375214594,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.8590821942251364,
+        "support": 2562.0
+      }
+    }
+  },
+  "split_sizes": {
+    "train": 3200,
+    "val": 800,
+    "test": 2562
+  }
+}

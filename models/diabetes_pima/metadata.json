@@ -1,0 +1,286 @@
+{
+  "task_key": "diabetes_pima",
+  "title": "PIMA Diabetes Screening",
+  "dataset_name": "diabetes.csv",
+  "dataset_version": "2026-11-25",
+  "model_name": "Logistic Regression",
+  "model_version": "2.0.0",
+  "training_timestamp": "2026-11-25T05:30:38.192959+00:00",
+  "random_state": 42,
+  "train_rows": 614,
+  "test_rows": 154,
+  "feature_names": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "feature_order": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "target_mapping": {
+    "0": "Low Diabetes Risk",
+    "1": "Diabetes Risk"
+  },
+  "preprocessing_config": "ColumnTransformer(SimpleImputer+StandardScaler) inside Pipeline",
+  "cv_scores": {
+    "Baseline (Dummy)": {
+      "cv_f1_mean": 0.0,
+      "cv_f1_std": 0.0,
+      "cv_f1_macro_mean": 0.3945,
+      "cv_balanced_acc_mean": 0.5,
+      "cv_roc_auc_mean": 0.5
+    },
+    "Logistic Regression": {
+      "cv_f1_mean": 0.6545,
+      "cv_f1_std": 0.0244,
+      "cv_f1_macro_mean": 0.7509,
+      "cv_balanced_acc_mean": 0.7386,
+      "cv_roc_auc_mean": 0.8434
+    },
+    "Decision Tree": {
+      "cv_f1_mean": 0.5888,
+      "cv_f1_std": 0.0619,
+      "cv_f1_macro_mean": 0.6958,
+      "cv_balanced_acc_mean": 0.6909,
+      "cv_roc_auc_mean": 0.7895
+    },
+    "Random Forest": {
+      "cv_f1_mean": 0.6341,
+      "cv_f1_std": 0.0169,
+      "cv_f1_macro_mean": 0.7332,
+      "cv_balanced_acc_mean": 0.7239,
+      "cv_roc_auc_mean": 0.8344
+    },
+    "SVM (RBF)": {
+      "cv_f1_mean": 0.6262,
+      "cv_f1_std": 0.02,
+      "cv_f1_macro_mean": 0.7299,
+      "cv_balanced_acc_mean": 0.7196,
+      "cv_roc_auc_mean": 0.834
+    },
+    "Gradient Boosting": {
+      "cv_f1_mean": 0.6216,
+      "cv_f1_std": 0.0264,
+      "cv_f1_macro_mean": 0.7187,
+      "cv_balanced_acc_mean": 0.7133,
+      "cv_roc_auc_mean": 0.8222
+    }
+  },
+  "train_scores": {
+    "Baseline (Dummy)": {
+      "train_accuracy": 0.6515,
+      "train_f1": 0.0
+    },
+    "Logistic Regression": {
+      "train_accuracy": 0.7964,
+      "train_f1": 0.6702
+    },
+    "Decision Tree": {
+      "train_accuracy": 0.7948,
+      "train_f1": 0.7123
+    },
+    "Random Forest": {
+      "train_accuracy": 0.8827,
+      "train_f1": 0.8182
+    },
+    "SVM (RBF)": {
+      "train_accuracy": 0.8322,
+      "train_f1": 0.7325
+    },
+    "Gradient Boosting": {
+      "train_accuracy": 0.8893,
+      "train_f1": 0.8274
+    }
+  },
+  "test_results": {
+    "Baseline (Dummy)": {
+      "accuracy": 0.6494,
+      "precision": 0.0,
+      "recall_sensitivity": 0.0,
+      "specificity": 1.0,
+      "f1_score": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.3506,
+      "brier_score": 0.3506,
+      "confusion_matrix": [
+        [
+          100,
+          0
+        ],
+        [
+          54,
+          0
+        ]
+      ],
+      "tn": 100,
+      "fp": 0,
+      "fn": 54,
+      "tp": 0
+    },
+    "Logistic Regression": {
+      "accuracy": 0.7078,
+      "precision": 0.6,
+      "recall_sensitivity": 0.5,
+      "specificity": 0.82,
+      "f1_score": 0.5455,
+      "roc_auc": 0.813,
+      "pr_auc": 0.6733,
+      "brier_score": 0.1754,
+      "confusion_matrix": [
+        [
+          82,
+          18
+        ],
+        [
+          27,
+          27
+        ]
+      ],
+      "tn": 82,
+      "fp": 18,
+      "fn": 27,
+      "tp": 27
+    },
+    "Decision Tree": {
+      "accuracy": 0.7857,
+      "precision": 0.6981,
+      "recall_sensitivity": 0.6852,
+      "specificity": 0.84,
+      "f1_score": 0.6916,
+      "roc_auc": 0.7887,
+      "pr_auc": 0.6203,
+      "brier_score": 0.1773,
+      "confusion_matrix": [
+        [
+          84,
+          16
+        ],
+        [
+          17,
+          37
+        ]
+      ],
+      "tn": 84,
+      "fp": 16,
+      "fn": 17,
+      "tp": 37
+    },
+    "Random Forest": {
+      "accuracy": 0.7403,
+      "precision": 0.6667,
+      "recall_sensitivity": 0.5185,
+      "specificity": 0.86,
+      "f1_score": 0.5833,
+      "roc_auc": 0.8117,
+      "pr_auc": 0.6651,
+      "brier_score": 0.167,
+      "confusion_matrix": [
+        [
+          86,
+          14
+        ],
+        [
+          26,
+          28
+        ]
+      ],
+      "tn": 86,
+      "fp": 14,
+      "fn": 26,
+      "tp": 28
+    },
+    "SVM (RBF)": {
+      "accuracy": 0.7208,
+      "precision": 0.6222,
+      "recall_sensitivity": 0.5185,
+      "specificity": 0.83,
+      "f1_score": 0.5657,
+      "roc_auc": 0.7985,
+      "pr_auc": 0.6748,
+      "brier_score": 0.1761,
+      "confusion_matrix": [
+        [
+          83,
+          17
+        ],
+        [
+          26,
+          28
+        ]
+      ],
+      "tn": 83,
+      "fp": 17,
+      "fn": 26,
+      "tp": 28
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.7403,
+      "precision": 0.6591,
+      "recall_sensitivity": 0.537,
+      "specificity": 0.85,
+      "f1_score": 0.5918,
+      "roc_auc": 0.8222,
+      "pr_auc": 0.6982,
+      "brier_score": 0.1646,
+      "confusion_matrix": [
+        [
+          85,
+          15
+        ],
+        [
+          25,
+          29
+        ]
+      ],
+      "tn": 85,
+      "fp": 15,
+      "fn": 25,
+      "tp": 29
+    }
+  },
+  "best_test_metrics": {
+    "accuracy": 0.7078,
+    "precision": 0.6,
+    "recall_sensitivity": 0.5,
+    "specificity": 0.82,
+    "f1_score": 0.5455,
+    "roc_auc": 0.813,
+    "pr_auc": 0.6733,
+    "brier_score": 0.1754,
+    "confusion_matrix": [
+      [
+        82,
+        18
+      ],
+      [
+        27,
+        27
+      ]
+    ],
+    "tn": 82,
+    "fp": 18,
+    "fn": 27,
+    "tp": 27
+  },
+  "dependency_versions": {
+    "python": "3.12.0",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  },
+  "notes": "Rebuilt from pima-indians-diabetes.ipynb WITHOUT target-grouped full-dataset imputation leakage. Invalid zeros masked as NaN and median-imputed inside training folds.",
+  "status": "active"
+}

@@ -1,0 +1,168 @@
+{
+  "model_id": "custom_cnn",
+  "hardware": "cpu",
+  "training_time_sec": null,
+  "epochs_trained": 4,
+  "best_val_macro_f1": null,
+  "generalization_gap": null,
+  "history": [],
+  "test_metrics": {
+    "loss": 0.424,
+    "accuracy": 0.8489,
+    "macro_precision": 0.8355,
+    "macro_recall": 0.8483,
+    "macro_f1": 0.8302,
+    "weighted_f1": 0.8414,
+    "roc_auc_ovr": 0.9854,
+    "confusion_matrix": [
+      [
+        138,
+        3,
+        0,
+        3,
+        25,
+        9,
+        4,
+        0
+      ],
+      [
+        2,
+        442,
+        1,
+        2,
+        1,
+        1,
+        18,
+        0
+      ],
+      [
+        3,
+        0,
+        200,
+        6,
+        13,
+        0,
+        5,
+        5
+      ],
+      [
+        19,
+        13,
+        11,
+        206,
+        21,
+        100,
+        64,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        0,
+        176,
+        1,
+        1,
+        0
+      ],
+      [
+        8,
+        1,
+        0,
+        20,
+        5,
+        170,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        3,
+        0,
+        0,
+        494,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        349
+      ]
+    ],
+    "per_class_report": {
+      "basophil": {
+        "precision": 0.7976878612716763,
+        "recall": 0.7582417582417582,
+        "f1-score": 0.7774647887323943,
+        "support": 182.0
+      },
+      "eosinophil": {
+        "precision": 0.9629629629629629,
+        "recall": 0.9464668094218416,
+        "f1-score": 0.9546436285097192,
+        "support": 467.0
+      },
+      "erythroblast": {
+        "precision": 0.91324200913242,
+        "recall": 0.8620689655172413,
+        "f1-score": 0.8869179600886918,
+        "support": 232.0
+      },
+      "ig": {
+        "precision": 0.8583333333333333,
+        "recall": 0.47465437788018433,
+        "f1-score": 0.6112759643916914,
+        "support": 434.0
+      },
+      "lymphocyte": {
+        "precision": 0.7302904564315352,
+        "recall": 0.967032967032967,
+        "f1-score": 0.8321513002364066,
+        "support": 182.0
+      },
+      "monocyte": {
+        "precision": 0.604982206405694,
+        "recall": 0.7981220657276995,
+        "f1-score": 0.6882591093117408,
+        "support": 213.0
+      },
+      "neutrophil": {
+        "precision": 0.8302521008403362,
+        "recall": 0.988,
+        "f1-score": 0.902283105022831,
+        "support": 500.0
+      },
+      "platelet": {
+        "precision": 0.9858757062146892,
+        "recall": 0.9914772727272727,
+        "f1-score": 0.9886685552407932,
+        "support": 352.0
+      },
+      "accuracy": 0.8489461358313818,
+      "macro avg": {
+        "precision": 0.8354533295740809,
+        "recall": 0.8482580270686206,
+        "f1-score": 0.8302080514417836,
+        "support": 2562.0
+      },
+      "weighted avg": {
+        "precision": 0.8599531925383402,
+        "recall": 0.8489461358313818,
+        "f1-score": 0.8413659298331407,
+        "support": 2562.0
+      }
+    }
+  },
+  "split_sizes": {
+    "train": 11952,
+    "val": 2561,
+    "test": 2562
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "selected_algorithm": "mlp_classifier",
+  "train_rows": 11952,
+  "val_rows": 2561,
+  "test_rows": 2562,
+  "validation_comparison": [
+    {
+      "algorithm": "logistic_regression",
+      "train_accuracy": 0.9473,
+      "val_accuracy": 0.9078,
+      "val_macro_precision": 0.8976,
+      "val_macro_recall": 0.9013,
+      "val_macro_f1": 0.8991,
+      "fit_seconds": 70.05
+    },
+    {
+      "algorithm": "random_forest",
+      "train_accuracy": 1.0,
+      "val_accuracy": 0.895,
+      "val_macro_precision": 0.8913,
+      "val_macro_recall": 0.8769,
+      "val_macro_f1": 0.8832,
+      "fit_seconds": 16.82
+    },
+    {
+      "algorithm": "extra_trees",
+      "train_accuracy": 1.0,
+      "val_accuracy": 0.893,
+      "val_macro_precision": 0.8904,
+      "val_macro_recall": 0.8727,
+      "val_macro_f1": 0.8805,
+      "fit_seconds": 6.61
+    },
+    {
+      "algorithm": "mlp_classifier",
+      "train_accuracy": 0.9917,
+      "val_accuracy": 0.9153,
+      "val_macro_precision": 0.9077,
+      "val_macro_recall": 0.9073,
+      "val_macro_f1": 0.9074,
+      "fit_seconds": 26.17,
+      "loss_curve": [
+        0.8071,
+        0.3281,
+        0.2354,
+        0.1787,
+        0.1396,
+        0.1103,
+        0.084,
+        0.0662,
+        0.0507,
+        0.0352,
+        0.027,
+        0.0187,
+        0.0187,
+        0.0142,
+        0.0141,
+        0.0155,
+        0.0109,
+        0.0072,
+        0.0066,
+        0.0034,
+        0.0026,
+        0.0023
+      ],
+      "validation_scores": [
+        0.8654,
+        0.8871,
+        0.9064,
+        0.908,
+        0.9139,
+        0.9055,
+        0.9114,
+        0.913,
+        0.9139,
+        0.9181,
+        0.9247,
+        0.9239,
+        0.9189,
+        0.9206,
+        0.9214,
+        0.9214,
+        0.9206,
+        0.9247,
+        0.9181,
+        0.9222,
+        0.9231,
+        0.9222
+      ]
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.9075,
+    "macro_precision": 0.8984,
+    "macro_recall": 0.8985,
+    "macro_f1": 0.8983
+  },
+  "per_class_report": {
+    "basophil": {
+      "precision": 0.8370786516853933,
+      "recall": 0.8186813186813187,
+      "f1-score": 0.8277777777777777,
+      "support": 182.0
+    },
+    "eosinophil": {
+      "precision": 0.9762419006479481,
+      "recall": 0.9678800856531049,
+      "f1-score": 0.9720430107526882,
+      "support": 467.0
+    },
+    "erythroblast": {
+      "precision": 0.9432314410480349,
+      "recall": 0.9310344827586207,
+      "f1-score": 0.9370932754880694,
+      "support": 232.0
+    },
+    "ig": {
+      "precision": 0.819047619047619,
+      "recall": 0.7926267281105991,
+      "f1-score": 0.8056206088992974,
+      "support": 434.0
+    },
+    "lymphocyte": {
+      "precision": 0.9130434782608695,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.9180327868852459,
+      "support": 182.0
+    },
+    "monocyte": {
+      "precision": 0.7873303167420814,
+      "recall": 0.8169014084507042,
+      "f1-score": 0.8018433179723502,
+      "support": 213.0
+    },
+    "neutrophil": {
+      "precision": 0.9166666666666666,
+      "recall": 0.946,
+      "f1-score": 0.9311023622047244,
+      "support": 500.0
+    },
+    "platelet": {
+      "precision": 0.9943019943019943,
+      "recall": 0.9914772727272727,
+      "f1-score": 0.9928876244665719,
+      "support": 352.0
+    },
+    "accuracy": 0.9074941451990632,
+    "macro avg": {
+      "precision": 0.8983677585500759,
+      "recall": 0.898459777432318,
+      "f1-score": 0.8983000955558407,
+      "support": 2562.0
+    },
+    "weighted avg": {
+      "precision": 0.9073975601234664,
+      "recall": 0.9074941451990632,
+      "f1-score": 0.9073250759595665,
+      "support": 2562.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      149,
+      0,
+      0,
+      20,
+      5,
+      8,
+      0,
+      0
+    ],
+    [
+      1,
+      452,
+      0,
+      4,
+      1,
+      3,
+      6,
+      0
+    ],
+    [
+      1,
+      0,
+      216,
+      5,
+      1,
+      3,
+      5,
+      1
+    ],
+    [
+      16,
+      5,
+      5,
+      344,
+      6,
+      30,
+      28,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      4,
+      168,
+      3,
+      3,
+      0
+    ],
+    [
+      6,
+      1,
+      0,
+      30,
+      1,
+      174,
+      1,
+      0
+    ],
+    [
+      2,
+      5,
+      4,
+      13,
+      2,
+      0,
+      473,
+      1
+    ],
+    [
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      349
+    ]
+  ],
+  "classes": [
+    "basophil",
+    "eosinophil",
+    "erythroblast",
+    "ig",
+    "lymphocyte",
+    "monocyte",
+    "neutrophil",
+    "platelet"
+  ]
+}

@@ -1,0 +1,16 @@
+.git
+.venv
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.env.local
+DEMO_CREDENTIALS.local.md
+qa_screenshots/
+backups/*.sql
+backups/*.meta.json
+backups/*.sha256
+*.log
+.vscode/
+.idea/

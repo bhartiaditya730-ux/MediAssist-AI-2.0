@@ -1,0 +1,28 @@
+{
+  "architecture": "TabularDiseaseDNN",
+  "input_dim": 13,
+  "hidden_layers": [
+    64,
+    32
+  ],
+  "output_dim": 1,
+  "dropout": 0.2,
+  "use_batch_norm": true,
+  "activation": "ReLU",
+  "loss_function": "BCEWithLogitsLoss",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "max_epochs": 25,
+  "epochs_trained": 25,
+  "best_epoch": 16,
+  "best_val_loss": 0.42076,
+  "early_stopping_patience": 10,
+  "random_state": 42,
+  "task_type": "binary",
+  "class_names": [
+    "0",
+    "1"
+  ]
+}

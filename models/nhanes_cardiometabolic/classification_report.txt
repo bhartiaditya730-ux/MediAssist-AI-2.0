@@ -1,0 +1,10 @@
+=== NHANES 2013–2014 Adult Diabetes Risk: Random Forest (Balanced) ===
+
+                                   precision    recall  f1-score   support
+
+Low Cardiometabolic Diabetes Risk       0.94      0.71      0.81       946
+           Elevated Diabetes Risk       0.32      0.74      0.44       171
+
+                         accuracy                           0.71      1117
+                        macro avg       0.63      0.72      0.62      1117
+                     weighted avg       0.84      0.71      0.75      1117

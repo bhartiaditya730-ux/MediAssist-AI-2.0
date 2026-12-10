@@ -1,0 +1,48 @@
+{
+  "valid": true,
+  "dataset_key": "diabetes_pima",
+  "title": "Diabetes (PIMA Indians)",
+  "source": "built_in",
+  "notes": "768 rows; zero-coded missing measurements masked to NaN and median-imputed strictly inside training folds.",
+  "rows": 768,
+  "feature_count": 8,
+  "feature_columns": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "numeric_columns": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "categorical_columns": [],
+  "target_column": "Outcome",
+  "task_type": "binary",
+  "num_classes": 2,
+  "class_distribution": {
+    "0": 500,
+    "1": 268
+  },
+  "imbalance_ratio": 1.866,
+  "missing_values_per_feature": {
+    "Glucose": 5,
+    "BloodPressure": 35,
+    "SkinThickness": 227,
+    "Insulin": 374,
+    "BMI": 11
+  },
+  "total_missing_cells": 652,
+  "zero_masked_columns": [],
+  "dataset_fingerprint": "08c88a5466df85db"
+}

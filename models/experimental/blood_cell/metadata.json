@@ -1,0 +1,88 @@
+{
+  "task": "Task 29 Experimental 6-Class Blood Cell",
+  "dataset": "data/user_ml_projects/datasets/blood_cell_images",
+  "excluded_classes": [
+    "ig",
+    "neutrophil"
+  ],
+  "classes": [
+    "basophil",
+    "eosinophil",
+    "erythroblast",
+    "lymphocyte",
+    "monocyte",
+    "platelet"
+  ],
+  "train_rows": 7599,
+  "val_rows": 1628,
+  "test_rows": 1628,
+  "class_distribution_train": {
+    "basophil": 848,
+    "eosinophil": 2178,
+    "erythroblast": 1086,
+    "lymphocyte": 850,
+    "monocyte": 993,
+    "platelet": 1644
+  },
+  "img_size": 224,
+  "best_epoch": 19,
+  "best_val_f1_macro": 0.7866,
+  "train_accuracy": 0.8489,
+  "test_accuracy": 0.8225,
+  "test_precision_macro": 0.7988,
+  "test_recall_macro": 0.8018,
+  "test_f1_macro": 0.7918,
+  "overfit_acc_gap": 0.0264,
+  "confusion_matrix": [
+    [
+      141,
+      9,
+      0,
+      16,
+      15,
+      1
+    ],
+    [
+      10,
+      413,
+      8,
+      13,
+      23,
+      0
+    ],
+    [
+      13,
+      7,
+      132,
+      48,
+      4,
+      28
+    ],
+    [
+      12,
+      1,
+      2,
+      161,
+      3,
+      3
+    ],
+    [
+      31,
+      14,
+      0,
+      5,
+      162,
+      1
+    ],
+    [
+      0,
+      1,
+      13,
+      7,
+      1,
+      330
+    ]
+  ],
+  "training_seconds_cpu": 378.14,
+  "trained_at_utc": "2026-12-08T19:02:35.184409+00:00"
+}

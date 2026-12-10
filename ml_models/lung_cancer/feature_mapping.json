@@ -1,0 +1,48 @@
+{
+  "feature_names": [
+    "GENDER",
+    "AGE",
+    "SMOKING",
+    "YELLOW_FINGERS",
+    "ANXIETY",
+    "PEER_PRESSURE",
+    "CHRONIC_DISEASE",
+    "FATIGUE",
+    "ALLERGY",
+    "WHEEZING",
+    "ALCOHOL_CONSUMING",
+    "COUGHING",
+    "SHORTNESS_OF_BREATH",
+    "SWALLOWING_DIFFICULTY",
+    "CHEST_PAIN"
+  ],
+  "symptoms_mapping": {
+    "Smoking": "SMOKING",
+    "Yellow fingers": "YELLOW_FINGERS",
+    "Anxiety": "ANXIETY",
+    "Peer pressure": "PEER_PRESSURE",
+    "Chronic disease": "CHRONIC_DISEASE",
+    "Fatigue": "FATIGUE",
+    "Allergy": "ALLERGY",
+    "Wheezing": "WHEEZING",
+    "Alcohol": "ALCOHOL_CONSUMING",
+    "Cough": "COUGHING",
+    "Shortness of breath": "SHORTNESS_OF_BREATH",
+    "Swallowing difficulty": "SWALLOWING_DIFFICULTY",
+    "Chest pain": "CHEST_PAIN"
+  },
+  "encoding": {
+    "GENDER": {
+      "M": 1,
+      "F": 0
+    },
+    "symptoms": {
+      "absent": 0,
+      "present": 1
+    },
+    "target": {
+      "0": "No Lung Cancer",
+      "1": "Potential Lung Cancer Risk"
+    }
+  }
+}

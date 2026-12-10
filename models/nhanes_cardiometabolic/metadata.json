@@ -1,0 +1,251 @@
+{
+  "task_key": "nhanes_cardiometabolic",
+  "title": "NHANES 2013\u20132014 Adult Diabetes Risk",
+  "dataset_name": "NHANES Cycle 8 (demographic+examination+labs+questionnaire)",
+  "dataset_version": "2026-11-25",
+  "model_name": "Random Forest (Balanced)",
+  "model_version": "2.0.0",
+  "training_timestamp": "2026-11-25T05:31:38.118031+00:00",
+  "random_state": 42,
+  "train_rows": 4464,
+  "test_rows": 1117,
+  "feature_names": [
+    "RIDAGEYR",
+    "gender",
+    "BMXBMI",
+    "BMXWAIST",
+    "BPXSY1",
+    "BPXDI1",
+    "LBXTC",
+    "LBDHDD"
+  ],
+  "feature_order": [
+    "RIDAGEYR",
+    "gender",
+    "BMXBMI",
+    "BMXWAIST",
+    "BPXSY1",
+    "BPXDI1",
+    "LBXTC",
+    "LBDHDD"
+  ],
+  "target_mapping": {
+    "0": "Low Cardiometabolic Diabetes Risk",
+    "1": "Elevated Diabetes Risk"
+  },
+  "preprocessing_config": "ColumnTransformer(SimpleImputer+StandardScaler) inside Pipeline",
+  "cv_scores": {
+    "Baseline (Dummy)": {
+      "cv_f1_mean": 0.0,
+      "cv_f1_std": 0.0,
+      "cv_f1_macro_mean": 0.4584,
+      "cv_balanced_acc_mean": 0.5,
+      "cv_roc_auc_mean": 0.5
+    },
+    "Logistic Regression (Balanced)": {
+      "cv_f1_mean": 0.4389,
+      "cv_f1_std": 0.0116,
+      "cv_f1_macro_mean": 0.623,
+      "cv_balanced_acc_mean": 0.7205,
+      "cv_roc_auc_mean": 0.8022
+    },
+    "Decision Tree (Balanced)": {
+      "cv_f1_mean": 0.406,
+      "cv_f1_std": 0.0204,
+      "cv_f1_macro_mean": 0.5812,
+      "cv_balanced_acc_mean": 0.7,
+      "cv_roc_auc_mean": 0.7718
+    },
+    "Random Forest (Balanced)": {
+      "cv_f1_mean": 0.4371,
+      "cv_f1_std": 0.0201,
+      "cv_f1_macro_mean": 0.6289,
+      "cv_balanced_acc_mean": 0.7115,
+      "cv_roc_auc_mean": 0.8068
+    },
+    "Gradient Boosting": {
+      "cv_f1_mean": 0.2921,
+      "cv_f1_std": 0.0212,
+      "cv_f1_macro_mean": 0.6049,
+      "cv_balanced_acc_mean": 0.5848,
+      "cv_roc_auc_mean": 0.8071
+    }
+  },
+  "train_scores": {
+    "Baseline (Dummy)": {
+      "train_accuracy": 0.8466,
+      "train_f1": 0.0
+    },
+    "Logistic Regression (Balanced)": {
+      "train_accuracy": 0.7151,
+      "train_f1": 0.4455
+    },
+    "Decision Tree (Balanced)": {
+      "train_accuracy": 0.6915,
+      "train_f1": 0.4577
+    },
+    "Random Forest (Balanced)": {
+      "train_accuracy": 0.7948,
+      "train_f1": 0.5896
+    },
+    "Gradient Boosting": {
+      "train_accuracy": 0.8835,
+      "train_f1": 0.4526
+    }
+  },
+  "test_results": {
+    "Baseline (Dummy)": {
+      "accuracy": 0.8469,
+      "precision": 0.0,
+      "recall_sensitivity": 0.0,
+      "specificity": 1.0,
+      "f1_score": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.1531,
+      "brier_score": 0.1531,
+      "confusion_matrix": [
+        [
+          946,
+          0
+        ],
+        [
+          171,
+          0
+        ]
+      ],
+      "tn": 946,
+      "fp": 0,
+      "fn": 171,
+      "tp": 0
+    },
+    "Logistic Regression (Balanced)": {
+      "accuracy": 0.7001,
+      "precision": 0.3038,
+      "recall_sensitivity": 0.7427,
+      "specificity": 0.6924,
+      "f1_score": 0.4312,
+      "roc_auc": 0.7943,
+      "pr_auc": 0.389,
+      "brier_score": 0.1908,
+      "confusion_matrix": [
+        [
+          655,
+          291
+        ],
+        [
+          44,
+          127
+        ]
+      ],
+      "tn": 655,
+      "fp": 291,
+      "fn": 44,
+      "tp": 127
+    },
+    "Decision Tree (Balanced)": {
+      "accuracy": 0.6643,
+      "precision": 0.2821,
+      "recall_sensitivity": 0.7719,
+      "specificity": 0.6448,
+      "f1_score": 0.4131,
+      "roc_auc": 0.7606,
+      "pr_auc": 0.3271,
+      "brier_score": 0.2082,
+      "confusion_matrix": [
+        [
+          610,
+          336
+        ],
+        [
+          39,
+          132
+        ]
+      ],
+      "tn": 610,
+      "fp": 336,
+      "fn": 39,
+      "tp": 132
+    },
+    "Random Forest (Balanced)": {
+      "accuracy": 0.7144,
+      "precision": 0.315,
+      "recall_sensitivity": 0.7368,
+      "specificity": 0.7104,
+      "f1_score": 0.4413,
+      "roc_auc": 0.8005,
+      "pr_auc": 0.4023,
+      "brier_score": 0.1692,
+      "confusion_matrix": [
+        [
+          672,
+          274
+        ],
+        [
+          45,
+          126
+        ]
+      ],
+      "tn": 672,
+      "fp": 274,
+      "fn": 45,
+      "tp": 126
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.8406,
+      "precision": 0.4545,
+      "recall_sensitivity": 0.2047,
+      "specificity": 0.9556,
+      "f1_score": 0.2823,
+      "roc_auc": 0.7988,
+      "pr_auc": 0.3949,
+      "brier_score": 0.1125,
+      "confusion_matrix": [
+        [
+          904,
+          42
+        ],
+        [
+          136,
+          35
+        ]
+      ],
+      "tn": 904,
+      "fp": 42,
+      "fn": 136,
+      "tp": 35
+    }
+  },
+  "best_test_metrics": {
+    "accuracy": 0.7144,
+    "precision": 0.315,
+    "recall_sensitivity": 0.7368,
+    "specificity": 0.7104,
+    "f1_score": 0.4413,
+    "roc_auc": 0.8005,
+    "pr_auc": 0.4023,
+    "brier_score": 0.1692,
+    "confusion_matrix": [
+      [
+        672,
+        274
+      ],
+      [
+        45,
+        126
+      ]
+    ],
+    "tn": 672,
+    "fp": 274,
+    "fn": 45,
+    "tp": 126
+  },
+  "dependency_versions": {
+    "python": "3.12.0",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  },
+  "notes": "Joined Cycle 8 adults >=20 on SEQN. Target = (LBXGH >= 6.5% OR DIQ010 == 1). Medications, LBXGH, and DIQ010 strictly excluded from features to prevent leakage.",
+  "status": "active"
+}

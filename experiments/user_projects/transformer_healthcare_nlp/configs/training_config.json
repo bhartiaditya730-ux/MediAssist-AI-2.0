@@ -1,0 +1,14 @@
+{
+  "base_model": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+  "license": "MIT",
+  "dataset": "tner/bc5cdr (BioCreative V CDR)",
+  "seed": 42,
+  "max_length": 96,
+  "batch_size": 16,
+  "epochs": 2,
+  "learning_rate": 0.0005,
+  "unfrozen_encoder_layers": 2,
+  "train_limit": 600,
+  "val_limit": 200,
+  "test_limit": 300
+}

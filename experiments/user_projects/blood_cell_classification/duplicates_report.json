@@ -1,0 +1,97 @@
+{
+  "duplicates_removed": 17,
+  "corrupt_skipped": 1,
+  "duplicates": [
+    {
+      "duplicate_entry": "bloodcells_dataset/basophil/BA_685720.jpg",
+      "kept_entry": "basophil\\BA_546746.jpg",
+      "sha256": "17f09da6b3e0cbc4cfe56c791349bb2368d93ef4bd57f52ec366a6b6d0c4167b"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/basophil/BA_786369.jpg",
+      "kept_entry": "basophil\\BA_225540.jpg",
+      "sha256": "e712caaae7b33a1467977d81db098d7d78b27de2f25428b6d92f48ab4c4fb2bc"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/basophil/BA_80990.jpg",
+      "kept_entry": "basophil\\BA_381452.jpg",
+      "sha256": "7daf8f0aab8026bf48798175f1d45de44083ffb27f22191053ce87065df668a6"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/basophil/BA_809918.jpg",
+      "kept_entry": "basophil\\BA_20201.jpg",
+      "sha256": "cc05d807830f110130d37d96866d12f1982650dfb0259938b0e6f9f03eefeeb2"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/basophil/BA_858229.jpg",
+      "kept_entry": "basophil\\BA_435917.jpg",
+      "sha256": "ef7aba766d1c3ea572aa7d2d6db98fba6223bd00d68964d9059361804229877f"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/basophil/BA_988506.jpg",
+      "kept_entry": "basophil\\BA_251042.jpg",
+      "sha256": "cd8215030fda38f682296989ef8b1bfffa805249e65c85be0f17883d0d4ca912"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/eosinophil/EO_433229.jpg",
+      "kept_entry": "eosinophil\\EO_220125.jpg",
+      "sha256": "58d940654efde9a897dddd165cb367780092898871b7bb13953c5dd521a6ba83"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/eosinophil/EO_728356.jpg",
+      "kept_entry": "eosinophil\\EO_621854.jpg",
+      "sha256": "9cb61d1ebd5dfbe2b935d4b0cdb4460c16d6938d61d5948c8c9e6333511762a8"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/eosinophil/EO_738445.jpg",
+      "kept_entry": "eosinophil\\EO_284748.jpg",
+      "sha256": "a139cc95462cf390ddea9570e50cf99c6fd23b9347152b27083753447a16f177"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/eosinophil/EO_873756.jpg",
+      "kept_entry": "eosinophil\\EO_65638.jpg",
+      "sha256": "e1a7171961a3cd07f77725db167d82b0b1a5ef1db9101778f9e200c1d45abee1"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/eosinophil/EO_918881.jpg",
+      "kept_entry": "eosinophil\\EO_890163.jpg",
+      "sha256": "d99e2bb5cbff79b78914b1252aa7b8ff5295d18c4f8056efe5ba3b12b7dc4ad8"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/eosinophil/EO_994040.jpg",
+      "kept_entry": "eosinophil\\EO_941266.jpg",
+      "sha256": "76f0fbb023fbde2903927f72bd82d2cf623c72df3038ef84fa2cb0f1ae7634c3"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/ig/PMY_225787.jpg",
+      "kept_entry": "ig\\PMY_187173.jpg",
+      "sha256": "de91583a8157c1e82062f4889b4c1c484c1a8a07d8ba43e69b45d7985b0b22aa"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/ig/PMY_586364.jpg",
+      "kept_entry": "ig\\PMY_497134.jpg",
+      "sha256": "b5459d7a1b43817cfba84606229a5c4f9cf25e17718fd38846a1d55744e19299"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/ig/PMY_753076.jpg",
+      "kept_entry": "ig\\PMY_538541.jpg",
+      "sha256": "84bfb28fbf47e882572832bc1766acc7871955cf84d6bc5a467e1d20f78b07bb"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/monocyte/MO_997225.jpg",
+      "kept_entry": "monocyte\\MO_145357.jpg",
+      "sha256": "fbbe5e93dbec48c49424ba85c8fa6babd75d079c8a352425977c5517daad80e6"
+    },
+    {
+      "duplicate_entry": "bloodcells_dataset/neutrophil/BNE_191112.jpg",
+      "kept_entry": "eosinophil\\EO_225902.jpg",
+      "sha256": "7d7295c1f1a94631dc92d29f8c6c71c982041ce1c9cec488eaff38774d44c40b"
+    }
+  ],
+  "corrupt": [
+    {
+      "entry": "COMPRESSION_NOTE.txt",
+      "reason": "unexpected_or_root_entry"
+    }
+  ]
+}

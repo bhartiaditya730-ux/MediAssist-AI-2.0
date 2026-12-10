@@ -1,0 +1,63 @@
+{
+  "valid": true,
+  "dataset_key": "heart_disease",
+  "title": "Heart Disease (Combined Multi-Cohort)",
+  "source": "built_in",
+  "notes": "918 deduplicated rows across Cleveland, Hungarian, Switzerland, and VA cohorts; chol=0/trestbps=0 masked to NaN before training-fold imputation; source column excluded.",
+  "rows": 918,
+  "feature_count": 13,
+  "feature_columns": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "numeric_columns": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "categorical_columns": [],
+  "target_column": "target",
+  "task_type": "binary",
+  "num_classes": 2,
+  "class_distribution": {
+    "1": 508,
+    "0": 410
+  },
+  "imbalance_ratio": 1.239,
+  "missing_values_per_feature": {
+    "trestbps": 60,
+    "chol": 201,
+    "fbs": 90,
+    "restecg": 2,
+    "thalach": 55,
+    "exang": 55,
+    "oldpeak": 62,
+    "slope": 307,
+    "ca": 609,
+    "thal": 484
+  },
+  "total_missing_cells": 1925,
+  "zero_masked_columns": [],
+  "dataset_fingerprint": "75ae0e83b510141d"
+}

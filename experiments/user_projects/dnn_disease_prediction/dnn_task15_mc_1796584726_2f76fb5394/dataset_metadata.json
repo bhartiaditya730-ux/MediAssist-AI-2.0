@@ -1,0 +1,36 @@
+{
+  "valid": true,
+  "dataset_key": "task15_mc_1796584726",
+  "title": "Task 15 Multiclass Test",
+  "source": "user_uploaded",
+  "notes": "Temporary multiclass test fixture",
+  "rows": 120,
+  "feature_count": 4,
+  "feature_columns": [
+    "f1",
+    "f2",
+    "f3",
+    "cat"
+  ],
+  "numeric_columns": [
+    "f1",
+    "f2",
+    "f3"
+  ],
+  "categorical_columns": [
+    "cat"
+  ],
+  "target_column": "stage",
+  "task_type": "multiclass",
+  "num_classes": 3,
+  "class_distribution": {
+    "stage_0": 40,
+    "stage_1": 40,
+    "stage_2": 40
+  },
+  "imbalance_ratio": 1.0,
+  "missing_values_per_feature": {},
+  "total_missing_cells": 0,
+  "zero_masked_columns": [],
+  "dataset_fingerprint": "52603139b0a277d7"
+}

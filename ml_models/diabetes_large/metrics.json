@@ -1,0 +1,131 @@
+{
+  "dataset": "diabetes_prediction_dataset.csv",
+  "random_state": 42,
+  "numeric_features": [
+    "age",
+    "hypertension",
+    "heart_disease",
+    "bmi",
+    "HbA1c_level",
+    "blood_glucose_level"
+  ],
+  "categorical_features": [
+    "gender",
+    "smoking_history"
+  ],
+  "best_model": "HistGradientBoosting (Balanced)",
+  "cv_training_scores": {
+    "Baseline (Most Frequent)": {
+      "mean_f1": 0.0,
+      "std_f1": 0.0
+    },
+    "Logistic Regression (Balanced)": {
+      "mean_f1": 0.5800122864272305,
+      "std_f1": 0.0018139738671921713
+    },
+    "Decision Tree (Balanced)": {
+      "mean_f1": 0.5874994289299047,
+      "std_f1": 0.007120186118288111
+    },
+    "Random Forest (Balanced)": {
+      "mean_f1": 0.6371370749499249,
+      "std_f1": 0.006368688735940386
+    },
+    "HistGradientBoosting (Balanced)": {
+      "mean_f1": 0.6414245823320439,
+      "std_f1": 0.00686793416981033
+    }
+  },
+  "test_evaluation": {
+    "Baseline (Most Frequent)": {
+      "accuracy": 0.9118044721788872,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.08819552782111284,
+      "confusion_matrix": [
+        [
+          17534,
+          0
+        ],
+        [
+          1696,
+          0
+        ]
+      ]
+    },
+    "Logistic Regression (Balanced)": {
+      "accuracy": 0.8844513780551222,
+      "precision": 0.4250712250712251,
+      "recall": 0.8797169811320755,
+      "f1_score": 0.5731847867844795,
+      "roc_auc": 0.9600683160587192,
+      "pr_auc": 0.8166344998155013,
+      "confusion_matrix": [
+        [
+          15516,
+          2018
+        ],
+        [
+          204,
+          1492
+        ]
+      ]
+    },
+    "Decision Tree (Balanced)": {
+      "accuracy": 0.8706708268330733,
+      "precision": 0.3996956632006087,
+      "recall": 0.9292452830188679,
+      "f1_score": 0.5589643553821599,
+      "roc_auc": 0.9712520458903564,
+      "pr_auc": 0.8496042441113467,
+      "confusion_matrix": [
+        [
+          15167,
+          2367
+        ],
+        [
+          120,
+          1576
+        ]
+      ]
+    },
+    "Random Forest (Balanced)": {
+      "accuracy": 0.9017680707228289,
+      "precision": 0.4703168255921255,
+      "recall": 0.9015330188679245,
+      "f1_score": 0.6181524156054174,
+      "roc_auc": 0.9742993767096165,
+      "pr_auc": 0.8748287898354643,
+      "confusion_matrix": [
+        [
+          15812,
+          1722
+        ],
+        [
+          167,
+          1529
+        ]
+      ]
+    },
+    "HistGradientBoosting (Balanced)": {
+      "accuracy": 0.903848153926157,
+      "precision": 0.47645429362880887,
+      "recall": 0.9127358490566038,
+      "f1_score": 0.6260869565217392,
+      "roc_auc": 0.9771748547565807,
+      "pr_auc": 0.8819812486525189,
+      "confusion_matrix": [
+        [
+          15833,
+          1701
+        ],
+        [
+          148,
+          1548
+        ]
+      ]
+    }
+  }
+}

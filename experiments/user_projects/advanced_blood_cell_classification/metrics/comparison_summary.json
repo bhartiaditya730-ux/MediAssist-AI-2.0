@@ -1,0 +1,44 @@
+{
+  "comparison": [
+    {
+      "model_id": "mlp_baseline",
+      "architecture": "Scikit-learn MLP (278-dim 64x64 handcrafted features)",
+      "test_accuracy": 0.9075,
+      "macro_precision": 0.8984,
+      "macro_recall": 0.8985,
+      "macro_f1": 0.8983,
+      "weighted_f1": null,
+      "training_time_sec": 26.17
+    },
+    {
+      "model_id": "custom_cnn",
+      "architecture": "PyTorch Custom CNN (64x64 RGB)",
+      "test_accuracy": 0.8489,
+      "macro_precision": 0.8355,
+      "macro_recall": 0.8483,
+      "macro_f1": 0.8302,
+      "weighted_f1": 0.8414,
+      "training_time_sec": null
+    },
+    {
+      "model_id": "resnet18",
+      "architecture": "PyTorch ResNet18 Transfer Learning (224x224 RGB)",
+      "test_accuracy": 0.8571,
+      "macro_precision": 0.838,
+      "macro_recall": 0.8391,
+      "macro_f1": 0.8333,
+      "weighted_f1": 0.8591,
+      "training_time_sec": 339.42
+    },
+    {
+      "model_id": "efficientnet_b0",
+      "architecture": "PyTorch EfficientNet-B0 Transfer Learning (224x224 RGB)",
+      "test_accuracy": 0.7471,
+      "macro_precision": 0.7313,
+      "macro_recall": 0.7066,
+      "macro_f1": 0.7015,
+      "weighted_f1": 0.7436,
+      "training_time_sec": 431.71
+    }
+  ]
+}

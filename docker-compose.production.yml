@@ -1,0 +1,58 @@
+services:
+  mysql:
+    image: mysql:8.0
+    restart: always
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-healthcare_db}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_PASSWORD:?MYSQL_PASSWORD must be set}
+    # MySQL is NOT exposed publicly in production; only internal compose network access is allowed.
+    volumes:
+      - mysql_prod_data:/var/lib/mysql
+      - ./database/healthcare_database.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build: .
+    restart: always
+    env_file: .env
+    environment:
+      APP_ENV: production
+      DEBUG: "false"
+      ENABLE_API_DOCS: "false"
+      MYSQL_HOST: mysql
+      MYSQL_PORT: 3306
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./models:/app/models:ro
+      - ./data:/app/data
+      - ./experiments:/app/experiments
+      - ./backups:/app/backups
+    depends_on:
+      mysql:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/api/ready"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    command: uvicorn backend.main:app --host 0.0.0.0 --port 8000 --workers 1
+
+  frontend:
+    build: .
+    restart: always
+    env_file: .env
+    environment:
+      BACKEND_URL: http://backend:8000
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      - backend
+    command: streamlit run frontend/app.py --server.address 0.0.0.0 --server.port 8501 --server.headless true
+
+volumes:
+  mysql_prod_data:

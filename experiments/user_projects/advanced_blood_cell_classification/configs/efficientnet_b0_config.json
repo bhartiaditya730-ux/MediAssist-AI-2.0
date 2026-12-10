@@ -1,0 +1,12 @@
+{
+  "model_id": "efficientnet_b0",
+  "image_size": 224,
+  "epochs": 2,
+  "batch_size": 64,
+  "lr": 0.001,
+  "train_subset": 3200,
+  "val_subset": 800,
+  "test_full": 2562,
+  "unfreeze_last_block_after_epoch": 1,
+  "seed": 42
+}
